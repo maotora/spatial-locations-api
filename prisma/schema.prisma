@@ -1,0 +1,120 @@
+generator client {
+  provider = "prisma-client-js"
+  output   = "./prisma/generated"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model countries {
+  id        Int                      @id @default(autoincrement())
+  iso       String                   @unique(map: "idx_countries_iso") @db.Char(2)
+  name      String
+  nicename  String
+  iso3      String?                  @db.Char(3)
+  numcode   Int?
+  phonecode Int
+  geom      Unsupported("geometry")?
+  districts districts[]
+  regions   regions[]
+  wards     wards[]
+}
+
+model districts {
+  district_name        String?
+  district_code        Int                      @id
+  general_locations_id Int?
+  region_id            Int?
+  country_id           Int?
+  geom                 Unsupported("geometry")?
+  countries            countries?               @relation(fields: [country_id], references: [id], onDelete: NoAction, onUpdate: NoAction)
+  general              general?                 @relation(fields: [general_locations_id], references: [id], onDelete: NoAction, onUpdate: NoAction)
+  regions              regions?                 @relation(fields: [region_id], references: [region_code], onDelete: NoAction, onUpdate: NoAction)
+  wards                wards[]
+
+  @@index([country_id], map: "idx_districts_country_id")
+  @@index([general_locations_id], map: "idx_districts_general_id")
+  @@index([region_id], map: "idx_districts_region_id")
+}
+
+model general {
+  id            Int                      @id @default(autoincrement())
+  country_id    Int?
+  region        String                   @db.VarChar
+  regioncode    Int
+  district      String                   @db.VarChar
+  districtcode  Int
+  ward          String                   @db.VarChar
+  wardcode      Int
+  street        String?                  @db.VarChar
+  search_vector Unsupported("tsvector")? @default(dbgenerated("to_tsvector('simple'::regconfig, (((((((((COALESCE(region, ''::character varying))::text || ' '::text) || (COALESCE(district, ''::character varying))::text) || ' '::text) || (COALESCE(ward, ''::character varying))::text) || ' '::text) || (COALESCE(street, ''::character varying))::text) || ' '::text) || (COALESCE(places, ''::character varying))::text))"))
+  districts     districts[]
+  places        places[]
+  regions       regions[]
+  wards         wards[]
+
+  @@index([search_vector], type: Gin)
+}
+
+model places {
+  id                   Int                      @id @default(autoincrement())
+  place_name           String?
+  ward_id              Int?
+  district_id          Int?
+  region_id            Int?
+  country_id           Int?
+  general_locations_id Int?
+  geom                 Unsupported("geometry")?
+  general              general?                 @relation(fields: [general_locations_id], references: [id], onDelete: NoAction, onUpdate: NoAction)
+
+  @@index([country_id], map: "idx_places_country_id")
+  @@index([district_id], map: "idx_places_district_id")
+  @@index([general_locations_id], map: "idx_places_general_id")
+  @@index([region_id], map: "idx_places_region_id")
+  @@index([ward_id], map: "idx_places_ward_id")
+}
+
+model regions {
+  region_name          String?
+  region_code          Int                      @id
+  general_locations_id Int?
+  country_id           Int?
+  geom                 Unsupported("geometry")?
+  districts            districts[]
+  countries            countries?               @relation(fields: [country_id], references: [id], onDelete: NoAction, onUpdate: NoAction)
+  general              general?                 @relation(fields: [general_locations_id], references: [id], onDelete: NoAction, onUpdate: NoAction)
+  wards                wards[]
+
+  @@index([country_id], map: "idx_regions_country_id")
+  @@index([general_locations_id], map: "idx_regions_general_id")
+}
+
+/// This table contains check constraints and requires additional setup for migrations. Visit https://pris.ly/d/check-constraints for more info.
+model spatial_ref_sys {
+  srid      Int     @id
+  auth_name String? @db.VarChar(256)
+  auth_srid Int?
+  srtext    String? @db.VarChar(2048)
+  proj4text String? @db.VarChar(2048)
+}
+
+model wards {
+  ward_name            String?
+  ward_code            Int                      @id
+  district_id          Int?
+  region_id            Int?
+  country_id           Int?
+  general_locations_id Int?
+  geom                 Unsupported("geometry")?
+  countries            countries?               @relation(fields: [country_id], references: [id], onDelete: NoAction, onUpdate: NoAction)
+  districts            districts?               @relation(fields: [district_id], references: [district_code], onDelete: NoAction, onUpdate: NoAction)
+  general              general?                 @relation(fields: [general_locations_id], references: [id], onDelete: NoAction, onUpdate: NoAction)
+  regions              regions?                 @relation(fields: [region_id], references: [region_code], onDelete: NoAction, onUpdate: NoAction)
+
+  @@index([country_id], map: "idx_wards_country_id")
+  @@index([district_id], map: "idx_wards_district_id")
+  @@index([general_locations_id], map: "idx_wards_general_id")
+  @@index([region_id], map: "idx_wards_region_id")
+}
