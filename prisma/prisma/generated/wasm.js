@@ -133,6 +133,9 @@ exports.Prisma.CountriesScalarFieldEnum = {
 exports.Prisma.DistrictsScalarFieldEnum = {
   district_name: 'district_name',
   district_code: 'district_code',
+  is_coastal_area: 'is_coastal_area',
+  coastal_area_type: 'coastal_area_type',
+  area_from_map: 'area_from_map',
   general_locations_id: 'general_locations_id',
   region_id: 'region_id',
   country_id: 'country_id'
@@ -153,6 +156,9 @@ exports.Prisma.GeneralScalarFieldEnum = {
 exports.Prisma.PlacesScalarFieldEnum = {
   id: 'id',
   place_name: 'place_name',
+  is_coastal_area: 'is_coastal_area',
+  coastal_area_type: 'coastal_area_type',
+  area_from_map: 'area_from_map',
   ward_id: 'ward_id',
   district_id: 'district_id',
   region_id: 'region_id',
@@ -163,6 +169,9 @@ exports.Prisma.PlacesScalarFieldEnum = {
 exports.Prisma.RegionsScalarFieldEnum = {
   region_name: 'region_name',
   region_code: 'region_code',
+  is_coastal_area: 'is_coastal_area',
+  area_from_map: 'area_from_map',
+  coastal_area_type: 'coastal_area_type',
   general_locations_id: 'general_locations_id',
   country_id: 'country_id'
 };
@@ -178,6 +187,9 @@ exports.Prisma.Spatial_ref_sysScalarFieldEnum = {
 exports.Prisma.WardsScalarFieldEnum = {
   ward_name: 'ward_name',
   ward_code: 'ward_code',
+  is_coastal_area: 'is_coastal_area',
+  coastal_area_type: 'coastal_area_type',
+  area_from_map: 'area_from_map',
   district_id: 'district_id',
   region_id: 'region_id',
   country_id: 'country_id',

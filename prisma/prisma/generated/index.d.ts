@@ -2815,6 +2815,9 @@ export namespace Prisma {
   export type DistrictsMinAggregateOutputType = {
     district_name: string | null
     district_code: number | null
+    is_coastal_area: boolean | null
+    coastal_area_type: string | null
+    area_from_map: boolean | null
     general_locations_id: number | null
     region_id: number | null
     country_id: number | null
@@ -2823,6 +2826,9 @@ export namespace Prisma {
   export type DistrictsMaxAggregateOutputType = {
     district_name: string | null
     district_code: number | null
+    is_coastal_area: boolean | null
+    coastal_area_type: string | null
+    area_from_map: boolean | null
     general_locations_id: number | null
     region_id: number | null
     country_id: number | null
@@ -2831,6 +2837,9 @@ export namespace Prisma {
   export type DistrictsCountAggregateOutputType = {
     district_name: number
     district_code: number
+    is_coastal_area: number
+    coastal_area_type: number
+    area_from_map: number
     general_locations_id: number
     region_id: number
     country_id: number
@@ -2855,6 +2864,9 @@ export namespace Prisma {
   export type DistrictsMinAggregateInputType = {
     district_name?: true
     district_code?: true
+    is_coastal_area?: true
+    coastal_area_type?: true
+    area_from_map?: true
     general_locations_id?: true
     region_id?: true
     country_id?: true
@@ -2863,6 +2875,9 @@ export namespace Prisma {
   export type DistrictsMaxAggregateInputType = {
     district_name?: true
     district_code?: true
+    is_coastal_area?: true
+    coastal_area_type?: true
+    area_from_map?: true
     general_locations_id?: true
     region_id?: true
     country_id?: true
@@ -2871,6 +2886,9 @@ export namespace Prisma {
   export type DistrictsCountAggregateInputType = {
     district_name?: true
     district_code?: true
+    is_coastal_area?: true
+    coastal_area_type?: true
+    area_from_map?: true
     general_locations_id?: true
     region_id?: true
     country_id?: true
@@ -2966,6 +2984,9 @@ export namespace Prisma {
   export type DistrictsGroupByOutputType = {
     district_name: string | null
     district_code: number
+    is_coastal_area: boolean | null
+    coastal_area_type: string | null
+    area_from_map: boolean | null
     general_locations_id: number | null
     region_id: number | null
     country_id: number | null
@@ -2993,6 +3014,9 @@ export namespace Prisma {
   export type districtsSelect<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = $Extensions.GetSelect<{
     district_name?: boolean
     district_code?: boolean
+    is_coastal_area?: boolean
+    coastal_area_type?: boolean
+    area_from_map?: boolean
     general_locations_id?: boolean
     region_id?: boolean
     country_id?: boolean
@@ -3006,6 +3030,9 @@ export namespace Prisma {
   export type districtsSelectCreateManyAndReturn<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = $Extensions.GetSelect<{
     district_name?: boolean
     district_code?: boolean
+    is_coastal_area?: boolean
+    coastal_area_type?: boolean
+    area_from_map?: boolean
     general_locations_id?: boolean
     region_id?: boolean
     country_id?: boolean
@@ -3017,6 +3044,9 @@ export namespace Prisma {
   export type districtsSelectUpdateManyAndReturn<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = $Extensions.GetSelect<{
     district_name?: boolean
     district_code?: boolean
+    is_coastal_area?: boolean
+    coastal_area_type?: boolean
+    area_from_map?: boolean
     general_locations_id?: boolean
     region_id?: boolean
     country_id?: boolean
@@ -3028,12 +3058,15 @@ export namespace Prisma {
   export type districtsSelectScalar = {
     district_name?: boolean
     district_code?: boolean
+    is_coastal_area?: boolean
+    coastal_area_type?: boolean
+    area_from_map?: boolean
     general_locations_id?: boolean
     region_id?: boolean
     country_id?: boolean
   }
 
-  export type districtsOmit<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = $Extensions.GetOmit<"district_name" | "district_code" | "general_locations_id" | "region_id" | "country_id", ExtArgs["result"]["districts"]>
+  export type districtsOmit<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = $Extensions.GetOmit<"district_name" | "district_code" | "is_coastal_area" | "coastal_area_type" | "area_from_map" | "general_locations_id" | "region_id" | "country_id", ExtArgs["result"]["districts"]>
   export type districtsInclude<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
     countries?: boolean | districts$countriesArgs<ExtArgs>
     general?: boolean | districts$generalArgs<ExtArgs>
@@ -3063,6 +3096,9 @@ export namespace Prisma {
     scalars: $Extensions.GetPayloadResult<{
       district_name: string | null
       district_code: number
+      is_coastal_area: boolean | null
+      coastal_area_type: string | null
+      area_from_map: boolean | null
       general_locations_id: number | null
       region_id: number | null
       country_id: number | null
@@ -3495,6 +3531,9 @@ export namespace Prisma {
   interface districtsFieldRefs {
     readonly district_name: FieldRef<"districts", 'String'>
     readonly district_code: FieldRef<"districts", 'Int'>
+    readonly is_coastal_area: FieldRef<"districts", 'Boolean'>
+    readonly coastal_area_type: FieldRef<"districts", 'String'>
+    readonly area_from_map: FieldRef<"districts", 'Boolean'>
     readonly general_locations_id: FieldRef<"districts", 'Int'>
     readonly region_id: FieldRef<"districts", 'Int'>
     readonly country_id: FieldRef<"districts", 'Int'>
@@ -5282,6 +5321,9 @@ export namespace Prisma {
   export type PlacesMinAggregateOutputType = {
     id: number | null
     place_name: string | null
+    is_coastal_area: boolean | null
+    coastal_area_type: string | null
+    area_from_map: boolean | null
     ward_id: number | null
     district_id: number | null
     region_id: number | null
@@ -5292,6 +5334,9 @@ export namespace Prisma {
   export type PlacesMaxAggregateOutputType = {
     id: number | null
     place_name: string | null
+    is_coastal_area: boolean | null
+    coastal_area_type: string | null
+    area_from_map: boolean | null
     ward_id: number | null
     district_id: number | null
     region_id: number | null
@@ -5302,6 +5347,9 @@ export namespace Prisma {
   export type PlacesCountAggregateOutputType = {
     id: number
     place_name: number
+    is_coastal_area: number
+    coastal_area_type: number
+    area_from_map: number
     ward_id: number
     district_id: number
     region_id: number
@@ -5332,6 +5380,9 @@ export namespace Prisma {
   export type PlacesMinAggregateInputType = {
     id?: true
     place_name?: true
+    is_coastal_area?: true
+    coastal_area_type?: true
+    area_from_map?: true
     ward_id?: true
     district_id?: true
     region_id?: true
@@ -5342,6 +5393,9 @@ export namespace Prisma {
   export type PlacesMaxAggregateInputType = {
     id?: true
     place_name?: true
+    is_coastal_area?: true
+    coastal_area_type?: true
+    area_from_map?: true
     ward_id?: true
     district_id?: true
     region_id?: true
@@ -5352,6 +5406,9 @@ export namespace Prisma {
   export type PlacesCountAggregateInputType = {
     id?: true
     place_name?: true
+    is_coastal_area?: true
+    coastal_area_type?: true
+    area_from_map?: true
     ward_id?: true
     district_id?: true
     region_id?: true
@@ -5449,6 +5506,9 @@ export namespace Prisma {
   export type PlacesGroupByOutputType = {
     id: number
     place_name: string | null
+    is_coastal_area: boolean | null
+    coastal_area_type: string | null
+    area_from_map: boolean | null
     ward_id: number | null
     district_id: number | null
     region_id: number | null
@@ -5478,6 +5538,9 @@ export namespace Prisma {
   export type placesSelect<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = $Extensions.GetSelect<{
     id?: boolean
     place_name?: boolean
+    is_coastal_area?: boolean
+    coastal_area_type?: boolean
+    area_from_map?: boolean
     ward_id?: boolean
     district_id?: boolean
     region_id?: boolean
@@ -5489,6 +5552,9 @@ export namespace Prisma {
   export type placesSelectCreateManyAndReturn<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = $Extensions.GetSelect<{
     id?: boolean
     place_name?: boolean
+    is_coastal_area?: boolean
+    coastal_area_type?: boolean
+    area_from_map?: boolean
     ward_id?: boolean
     district_id?: boolean
     region_id?: boolean
@@ -5500,6 +5566,9 @@ export namespace Prisma {
   export type placesSelectUpdateManyAndReturn<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = $Extensions.GetSelect<{
     id?: boolean
     place_name?: boolean
+    is_coastal_area?: boolean
+    coastal_area_type?: boolean
+    area_from_map?: boolean
     ward_id?: boolean
     district_id?: boolean
     region_id?: boolean
@@ -5511,6 +5580,9 @@ export namespace Prisma {
   export type placesSelectScalar = {
     id?: boolean
     place_name?: boolean
+    is_coastal_area?: boolean
+    coastal_area_type?: boolean
+    area_from_map?: boolean
     ward_id?: boolean
     district_id?: boolean
     region_id?: boolean
@@ -5518,7 +5590,7 @@ export namespace Prisma {
     general_locations_id?: boolean
   }
 
-  export type placesOmit<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = $Extensions.GetOmit<"id" | "place_name" | "ward_id" | "district_id" | "region_id" | "country_id" | "general_locations_id", ExtArgs["result"]["places"]>
+  export type placesOmit<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = $Extensions.GetOmit<"id" | "place_name" | "is_coastal_area" | "coastal_area_type" | "area_from_map" | "ward_id" | "district_id" | "region_id" | "country_id" | "general_locations_id", ExtArgs["result"]["places"]>
   export type placesInclude<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
     general?: boolean | places$generalArgs<ExtArgs>
   }
@@ -5537,6 +5609,9 @@ export namespace Prisma {
     scalars: $Extensions.GetPayloadResult<{
       id: number
       place_name: string | null
+      is_coastal_area: boolean | null
+      coastal_area_type: string | null
+      area_from_map: boolean | null
       ward_id: number | null
       district_id: number | null
       region_id: number | null
@@ -5968,6 +6043,9 @@ export namespace Prisma {
   interface placesFieldRefs {
     readonly id: FieldRef<"places", 'Int'>
     readonly place_name: FieldRef<"places", 'String'>
+    readonly is_coastal_area: FieldRef<"places", 'Boolean'>
+    readonly coastal_area_type: FieldRef<"places", 'String'>
+    readonly area_from_map: FieldRef<"places", 'Boolean'>
     readonly ward_id: FieldRef<"places", 'Int'>
     readonly district_id: FieldRef<"places", 'Int'>
     readonly region_id: FieldRef<"places", 'Int'>
@@ -6433,6 +6511,9 @@ export namespace Prisma {
   export type RegionsMinAggregateOutputType = {
     region_name: string | null
     region_code: number | null
+    is_coastal_area: boolean | null
+    area_from_map: boolean | null
+    coastal_area_type: string | null
     general_locations_id: number | null
     country_id: number | null
   }
@@ -6440,6 +6521,9 @@ export namespace Prisma {
   export type RegionsMaxAggregateOutputType = {
     region_name: string | null
     region_code: number | null
+    is_coastal_area: boolean | null
+    area_from_map: boolean | null
+    coastal_area_type: string | null
     general_locations_id: number | null
     country_id: number | null
   }
@@ -6447,6 +6531,9 @@ export namespace Prisma {
   export type RegionsCountAggregateOutputType = {
     region_name: number
     region_code: number
+    is_coastal_area: number
+    area_from_map: number
+    coastal_area_type: number
     general_locations_id: number
     country_id: number
     _all: number
@@ -6468,6 +6555,9 @@ export namespace Prisma {
   export type RegionsMinAggregateInputType = {
     region_name?: true
     region_code?: true
+    is_coastal_area?: true
+    area_from_map?: true
+    coastal_area_type?: true
     general_locations_id?: true
     country_id?: true
   }
@@ -6475,6 +6565,9 @@ export namespace Prisma {
   export type RegionsMaxAggregateInputType = {
     region_name?: true
     region_code?: true
+    is_coastal_area?: true
+    area_from_map?: true
+    coastal_area_type?: true
     general_locations_id?: true
     country_id?: true
   }
@@ -6482,6 +6575,9 @@ export namespace Prisma {
   export type RegionsCountAggregateInputType = {
     region_name?: true
     region_code?: true
+    is_coastal_area?: true
+    area_from_map?: true
+    coastal_area_type?: true
     general_locations_id?: true
     country_id?: true
     _all?: true
@@ -6576,6 +6672,9 @@ export namespace Prisma {
   export type RegionsGroupByOutputType = {
     region_name: string | null
     region_code: number
+    is_coastal_area: boolean | null
+    area_from_map: boolean | null
+    coastal_area_type: string | null
     general_locations_id: number | null
     country_id: number | null
     _count: RegionsCountAggregateOutputType | null
@@ -6602,6 +6701,9 @@ export namespace Prisma {
   export type regionsSelect<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = $Extensions.GetSelect<{
     region_name?: boolean
     region_code?: boolean
+    is_coastal_area?: boolean
+    area_from_map?: boolean
+    coastal_area_type?: boolean
     general_locations_id?: boolean
     country_id?: boolean
     districts?: boolean | regions$districtsArgs<ExtArgs>
@@ -6614,6 +6716,9 @@ export namespace Prisma {
   export type regionsSelectCreateManyAndReturn<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = $Extensions.GetSelect<{
     region_name?: boolean
     region_code?: boolean
+    is_coastal_area?: boolean
+    area_from_map?: boolean
+    coastal_area_type?: boolean
     general_locations_id?: boolean
     country_id?: boolean
     countries?: boolean | regions$countriesArgs<ExtArgs>
@@ -6623,6 +6728,9 @@ export namespace Prisma {
   export type regionsSelectUpdateManyAndReturn<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = $Extensions.GetSelect<{
     region_name?: boolean
     region_code?: boolean
+    is_coastal_area?: boolean
+    area_from_map?: boolean
+    coastal_area_type?: boolean
     general_locations_id?: boolean
     country_id?: boolean
     countries?: boolean | regions$countriesArgs<ExtArgs>
@@ -6632,11 +6740,14 @@ export namespace Prisma {
   export type regionsSelectScalar = {
     region_name?: boolean
     region_code?: boolean
+    is_coastal_area?: boolean
+    area_from_map?: boolean
+    coastal_area_type?: boolean
     general_locations_id?: boolean
     country_id?: boolean
   }
 
-  export type regionsOmit<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = $Extensions.GetOmit<"region_name" | "region_code" | "general_locations_id" | "country_id", ExtArgs["result"]["regions"]>
+  export type regionsOmit<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = $Extensions.GetOmit<"region_name" | "region_code" | "is_coastal_area" | "area_from_map" | "coastal_area_type" | "general_locations_id" | "country_id", ExtArgs["result"]["regions"]>
   export type regionsInclude<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
     districts?: boolean | regions$districtsArgs<ExtArgs>
     countries?: boolean | regions$countriesArgs<ExtArgs>
@@ -6664,6 +6775,9 @@ export namespace Prisma {
     scalars: $Extensions.GetPayloadResult<{
       region_name: string | null
       region_code: number
+      is_coastal_area: boolean | null
+      area_from_map: boolean | null
+      coastal_area_type: string | null
       general_locations_id: number | null
       country_id: number | null
     }, ExtArgs["result"]["regions"]>
@@ -7095,6 +7209,9 @@ export namespace Prisma {
   interface regionsFieldRefs {
     readonly region_name: FieldRef<"regions", 'String'>
     readonly region_code: FieldRef<"regions", 'Int'>
+    readonly is_coastal_area: FieldRef<"regions", 'Boolean'>
+    readonly area_from_map: FieldRef<"regions", 'Boolean'>
+    readonly coastal_area_type: FieldRef<"regions", 'String'>
     readonly general_locations_id: FieldRef<"regions", 'Int'>
     readonly country_id: FieldRef<"regions", 'Int'>
   }
@@ -8661,6 +8778,9 @@ export namespace Prisma {
   export type WardsMinAggregateOutputType = {
     ward_name: string | null
     ward_code: number | null
+    is_coastal_area: boolean | null
+    coastal_area_type: string | null
+    area_from_map: boolean | null
     district_id: number | null
     region_id: number | null
     country_id: number | null
@@ -8670,6 +8790,9 @@ export namespace Prisma {
   export type WardsMaxAggregateOutputType = {
     ward_name: string | null
     ward_code: number | null
+    is_coastal_area: boolean | null
+    coastal_area_type: string | null
+    area_from_map: boolean | null
     district_id: number | null
     region_id: number | null
     country_id: number | null
@@ -8679,6 +8802,9 @@ export namespace Prisma {
   export type WardsCountAggregateOutputType = {
     ward_name: number
     ward_code: number
+    is_coastal_area: number
+    coastal_area_type: number
+    area_from_map: number
     district_id: number
     region_id: number
     country_id: number
@@ -8706,6 +8832,9 @@ export namespace Prisma {
   export type WardsMinAggregateInputType = {
     ward_name?: true
     ward_code?: true
+    is_coastal_area?: true
+    coastal_area_type?: true
+    area_from_map?: true
     district_id?: true
     region_id?: true
     country_id?: true
@@ -8715,6 +8844,9 @@ export namespace Prisma {
   export type WardsMaxAggregateInputType = {
     ward_name?: true
     ward_code?: true
+    is_coastal_area?: true
+    coastal_area_type?: true
+    area_from_map?: true
     district_id?: true
     region_id?: true
     country_id?: true
@@ -8724,6 +8856,9 @@ export namespace Prisma {
   export type WardsCountAggregateInputType = {
     ward_name?: true
     ward_code?: true
+    is_coastal_area?: true
+    coastal_area_type?: true
+    area_from_map?: true
     district_id?: true
     region_id?: true
     country_id?: true
@@ -8820,6 +8955,9 @@ export namespace Prisma {
   export type WardsGroupByOutputType = {
     ward_name: string | null
     ward_code: number
+    is_coastal_area: boolean | null
+    coastal_area_type: string | null
+    area_from_map: boolean | null
     district_id: number | null
     region_id: number | null
     country_id: number | null
@@ -8848,6 +8986,9 @@ export namespace Prisma {
   export type wardsSelect<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = $Extensions.GetSelect<{
     ward_name?: boolean
     ward_code?: boolean
+    is_coastal_area?: boolean
+    coastal_area_type?: boolean
+    area_from_map?: boolean
     district_id?: boolean
     region_id?: boolean
     country_id?: boolean
@@ -8861,6 +9002,9 @@ export namespace Prisma {
   export type wardsSelectCreateManyAndReturn<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = $Extensions.GetSelect<{
     ward_name?: boolean
     ward_code?: boolean
+    is_coastal_area?: boolean
+    coastal_area_type?: boolean
+    area_from_map?: boolean
     district_id?: boolean
     region_id?: boolean
     country_id?: boolean
@@ -8874,6 +9018,9 @@ export namespace Prisma {
   export type wardsSelectUpdateManyAndReturn<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = $Extensions.GetSelect<{
     ward_name?: boolean
     ward_code?: boolean
+    is_coastal_area?: boolean
+    coastal_area_type?: boolean
+    area_from_map?: boolean
     district_id?: boolean
     region_id?: boolean
     country_id?: boolean
@@ -8887,13 +9034,16 @@ export namespace Prisma {
   export type wardsSelectScalar = {
     ward_name?: boolean
     ward_code?: boolean
+    is_coastal_area?: boolean
+    coastal_area_type?: boolean
+    area_from_map?: boolean
     district_id?: boolean
     region_id?: boolean
     country_id?: boolean
     general_locations_id?: boolean
   }
 
-  export type wardsOmit<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = $Extensions.GetOmit<"ward_name" | "ward_code" | "district_id" | "region_id" | "country_id" | "general_locations_id", ExtArgs["result"]["wards"]>
+  export type wardsOmit<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = $Extensions.GetOmit<"ward_name" | "ward_code" | "is_coastal_area" | "coastal_area_type" | "area_from_map" | "district_id" | "region_id" | "country_id" | "general_locations_id", ExtArgs["result"]["wards"]>
   export type wardsInclude<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
     countries?: boolean | wards$countriesArgs<ExtArgs>
     districts?: boolean | wards$districtsArgs<ExtArgs>
@@ -8924,6 +9074,9 @@ export namespace Prisma {
     scalars: $Extensions.GetPayloadResult<{
       ward_name: string | null
       ward_code: number
+      is_coastal_area: boolean | null
+      coastal_area_type: string | null
+      area_from_map: boolean | null
       district_id: number | null
       region_id: number | null
       country_id: number | null
@@ -9357,6 +9510,9 @@ export namespace Prisma {
   interface wardsFieldRefs {
     readonly ward_name: FieldRef<"wards", 'String'>
     readonly ward_code: FieldRef<"wards", 'Int'>
+    readonly is_coastal_area: FieldRef<"wards", 'Boolean'>
+    readonly coastal_area_type: FieldRef<"wards", 'String'>
+    readonly area_from_map: FieldRef<"wards", 'Boolean'>
     readonly district_id: FieldRef<"wards", 'Int'>
     readonly region_id: FieldRef<"wards", 'Int'>
     readonly country_id: FieldRef<"wards", 'Int'>
@@ -9881,6 +10037,9 @@ export namespace Prisma {
   export const DistrictsScalarFieldEnum: {
     district_name: 'district_name',
     district_code: 'district_code',
+    is_coastal_area: 'is_coastal_area',
+    coastal_area_type: 'coastal_area_type',
+    area_from_map: 'area_from_map',
     general_locations_id: 'general_locations_id',
     region_id: 'region_id',
     country_id: 'country_id'
@@ -9907,6 +10066,9 @@ export namespace Prisma {
   export const PlacesScalarFieldEnum: {
     id: 'id',
     place_name: 'place_name',
+    is_coastal_area: 'is_coastal_area',
+    coastal_area_type: 'coastal_area_type',
+    area_from_map: 'area_from_map',
     ward_id: 'ward_id',
     district_id: 'district_id',
     region_id: 'region_id',
@@ -9920,6 +10082,9 @@ export namespace Prisma {
   export const RegionsScalarFieldEnum: {
     region_name: 'region_name',
     region_code: 'region_code',
+    is_coastal_area: 'is_coastal_area',
+    area_from_map: 'area_from_map',
+    coastal_area_type: 'coastal_area_type',
     general_locations_id: 'general_locations_id',
     country_id: 'country_id'
   };
@@ -9941,6 +10106,9 @@ export namespace Prisma {
   export const WardsScalarFieldEnum: {
     ward_name: 'ward_name',
     ward_code: 'ward_code',
+    is_coastal_area: 'is_coastal_area',
+    coastal_area_type: 'coastal_area_type',
+    area_from_map: 'area_from_map',
     district_id: 'district_id',
     region_id: 'region_id',
     country_id: 'country_id',
@@ -10004,6 +10172,13 @@ export namespace Prisma {
    * Reference to a field of type 'String[]'
    */
   export type ListStringFieldRefInput<$PrismaModel> = FieldRefInputType<$PrismaModel, 'String[]'>
+    
+
+
+  /**
+   * Reference to a field of type 'Boolean'
+   */
+  export type BooleanFieldRefInput<$PrismaModel> = FieldRefInputType<$PrismaModel, 'Boolean'>
     
 
 
@@ -10103,6 +10278,9 @@ export namespace Prisma {
     NOT?: districtsWhereInput | districtsWhereInput[]
     district_name?: StringNullableFilter<"districts"> | string | null
     district_code?: IntFilter<"districts"> | number
+    is_coastal_area?: BoolNullableFilter<"districts"> | boolean | null
+    coastal_area_type?: StringNullableFilter<"districts"> | string | null
+    area_from_map?: BoolNullableFilter<"districts"> | boolean | null
     general_locations_id?: IntNullableFilter<"districts"> | number | null
     region_id?: IntNullableFilter<"districts"> | number | null
     country_id?: IntNullableFilter<"districts"> | number | null
@@ -10115,6 +10293,9 @@ export namespace Prisma {
   export type districtsOrderByWithRelationInput = {
     district_name?: SortOrderInput | SortOrder
     district_code?: SortOrder
+    is_coastal_area?: SortOrderInput | SortOrder
+    coastal_area_type?: SortOrderInput | SortOrder
+    area_from_map?: SortOrderInput | SortOrder
     general_locations_id?: SortOrderInput | SortOrder
     region_id?: SortOrderInput | SortOrder
     country_id?: SortOrderInput | SortOrder
@@ -10130,6 +10311,9 @@ export namespace Prisma {
     OR?: districtsWhereInput[]
     NOT?: districtsWhereInput | districtsWhereInput[]
     district_name?: StringNullableFilter<"districts"> | string | null
+    is_coastal_area?: BoolNullableFilter<"districts"> | boolean | null
+    coastal_area_type?: StringNullableFilter<"districts"> | string | null
+    area_from_map?: BoolNullableFilter<"districts"> | boolean | null
     general_locations_id?: IntNullableFilter<"districts"> | number | null
     region_id?: IntNullableFilter<"districts"> | number | null
     country_id?: IntNullableFilter<"districts"> | number | null
@@ -10142,6 +10326,9 @@ export namespace Prisma {
   export type districtsOrderByWithAggregationInput = {
     district_name?: SortOrderInput | SortOrder
     district_code?: SortOrder
+    is_coastal_area?: SortOrderInput | SortOrder
+    coastal_area_type?: SortOrderInput | SortOrder
+    area_from_map?: SortOrderInput | SortOrder
     general_locations_id?: SortOrderInput | SortOrder
     region_id?: SortOrderInput | SortOrder
     country_id?: SortOrderInput | SortOrder
@@ -10158,6 +10345,9 @@ export namespace Prisma {
     NOT?: districtsScalarWhereWithAggregatesInput | districtsScalarWhereWithAggregatesInput[]
     district_name?: StringNullableWithAggregatesFilter<"districts"> | string | null
     district_code?: IntWithAggregatesFilter<"districts"> | number
+    is_coastal_area?: BoolNullableWithAggregatesFilter<"districts"> | boolean | null
+    coastal_area_type?: StringNullableWithAggregatesFilter<"districts"> | string | null
+    area_from_map?: BoolNullableWithAggregatesFilter<"districts"> | boolean | null
     general_locations_id?: IntNullableWithAggregatesFilter<"districts"> | number | null
     region_id?: IntNullableWithAggregatesFilter<"districts"> | number | null
     country_id?: IntNullableWithAggregatesFilter<"districts"> | number | null
@@ -10255,6 +10445,9 @@ export namespace Prisma {
     NOT?: placesWhereInput | placesWhereInput[]
     id?: IntFilter<"places"> | number
     place_name?: StringNullableFilter<"places"> | string | null
+    is_coastal_area?: BoolNullableFilter<"places"> | boolean | null
+    coastal_area_type?: StringNullableFilter<"places"> | string | null
+    area_from_map?: BoolNullableFilter<"places"> | boolean | null
     ward_id?: IntNullableFilter<"places"> | number | null
     district_id?: IntNullableFilter<"places"> | number | null
     region_id?: IntNullableFilter<"places"> | number | null
@@ -10266,6 +10459,9 @@ export namespace Prisma {
   export type placesOrderByWithRelationInput = {
     id?: SortOrder
     place_name?: SortOrderInput | SortOrder
+    is_coastal_area?: SortOrderInput | SortOrder
+    coastal_area_type?: SortOrderInput | SortOrder
+    area_from_map?: SortOrderInput | SortOrder
     ward_id?: SortOrderInput | SortOrder
     district_id?: SortOrderInput | SortOrder
     region_id?: SortOrderInput | SortOrder
@@ -10280,6 +10476,9 @@ export namespace Prisma {
     OR?: placesWhereInput[]
     NOT?: placesWhereInput | placesWhereInput[]
     place_name?: StringNullableFilter<"places"> | string | null
+    is_coastal_area?: BoolNullableFilter<"places"> | boolean | null
+    coastal_area_type?: StringNullableFilter<"places"> | string | null
+    area_from_map?: BoolNullableFilter<"places"> | boolean | null
     ward_id?: IntNullableFilter<"places"> | number | null
     district_id?: IntNullableFilter<"places"> | number | null
     region_id?: IntNullableFilter<"places"> | number | null
@@ -10291,6 +10490,9 @@ export namespace Prisma {
   export type placesOrderByWithAggregationInput = {
     id?: SortOrder
     place_name?: SortOrderInput | SortOrder
+    is_coastal_area?: SortOrderInput | SortOrder
+    coastal_area_type?: SortOrderInput | SortOrder
+    area_from_map?: SortOrderInput | SortOrder
     ward_id?: SortOrderInput | SortOrder
     district_id?: SortOrderInput | SortOrder
     region_id?: SortOrderInput | SortOrder
@@ -10309,6 +10511,9 @@ export namespace Prisma {
     NOT?: placesScalarWhereWithAggregatesInput | placesScalarWhereWithAggregatesInput[]
     id?: IntWithAggregatesFilter<"places"> | number
     place_name?: StringNullableWithAggregatesFilter<"places"> | string | null
+    is_coastal_area?: BoolNullableWithAggregatesFilter<"places"> | boolean | null
+    coastal_area_type?: StringNullableWithAggregatesFilter<"places"> | string | null
+    area_from_map?: BoolNullableWithAggregatesFilter<"places"> | boolean | null
     ward_id?: IntNullableWithAggregatesFilter<"places"> | number | null
     district_id?: IntNullableWithAggregatesFilter<"places"> | number | null
     region_id?: IntNullableWithAggregatesFilter<"places"> | number | null
@@ -10322,6 +10527,9 @@ export namespace Prisma {
     NOT?: regionsWhereInput | regionsWhereInput[]
     region_name?: StringNullableFilter<"regions"> | string | null
     region_code?: IntFilter<"regions"> | number
+    is_coastal_area?: BoolNullableFilter<"regions"> | boolean | null
+    area_from_map?: BoolNullableFilter<"regions"> | boolean | null
+    coastal_area_type?: StringNullableFilter<"regions"> | string | null
     general_locations_id?: IntNullableFilter<"regions"> | number | null
     country_id?: IntNullableFilter<"regions"> | number | null
     districts?: DistrictsListRelationFilter
@@ -10333,6 +10541,9 @@ export namespace Prisma {
   export type regionsOrderByWithRelationInput = {
     region_name?: SortOrderInput | SortOrder
     region_code?: SortOrder
+    is_coastal_area?: SortOrderInput | SortOrder
+    area_from_map?: SortOrderInput | SortOrder
+    coastal_area_type?: SortOrderInput | SortOrder
     general_locations_id?: SortOrderInput | SortOrder
     country_id?: SortOrderInput | SortOrder
     districts?: districtsOrderByRelationAggregateInput
@@ -10347,6 +10558,9 @@ export namespace Prisma {
     OR?: regionsWhereInput[]
     NOT?: regionsWhereInput | regionsWhereInput[]
     region_name?: StringNullableFilter<"regions"> | string | null
+    is_coastal_area?: BoolNullableFilter<"regions"> | boolean | null
+    area_from_map?: BoolNullableFilter<"regions"> | boolean | null
+    coastal_area_type?: StringNullableFilter<"regions"> | string | null
     general_locations_id?: IntNullableFilter<"regions"> | number | null
     country_id?: IntNullableFilter<"regions"> | number | null
     districts?: DistrictsListRelationFilter
@@ -10358,6 +10572,9 @@ export namespace Prisma {
   export type regionsOrderByWithAggregationInput = {
     region_name?: SortOrderInput | SortOrder
     region_code?: SortOrder
+    is_coastal_area?: SortOrderInput | SortOrder
+    area_from_map?: SortOrderInput | SortOrder
+    coastal_area_type?: SortOrderInput | SortOrder
     general_locations_id?: SortOrderInput | SortOrder
     country_id?: SortOrderInput | SortOrder
     _count?: regionsCountOrderByAggregateInput
@@ -10373,6 +10590,9 @@ export namespace Prisma {
     NOT?: regionsScalarWhereWithAggregatesInput | regionsScalarWhereWithAggregatesInput[]
     region_name?: StringNullableWithAggregatesFilter<"regions"> | string | null
     region_code?: IntWithAggregatesFilter<"regions"> | number
+    is_coastal_area?: BoolNullableWithAggregatesFilter<"regions"> | boolean | null
+    area_from_map?: BoolNullableWithAggregatesFilter<"regions"> | boolean | null
+    coastal_area_type?: StringNullableWithAggregatesFilter<"regions"> | string | null
     general_locations_id?: IntNullableWithAggregatesFilter<"regions"> | number | null
     country_id?: IntNullableWithAggregatesFilter<"regions"> | number | null
   }
@@ -10437,6 +10657,9 @@ export namespace Prisma {
     NOT?: wardsWhereInput | wardsWhereInput[]
     ward_name?: StringNullableFilter<"wards"> | string | null
     ward_code?: IntFilter<"wards"> | number
+    is_coastal_area?: BoolNullableFilter<"wards"> | boolean | null
+    coastal_area_type?: StringNullableFilter<"wards"> | string | null
+    area_from_map?: BoolNullableFilter<"wards"> | boolean | null
     district_id?: IntNullableFilter<"wards"> | number | null
     region_id?: IntNullableFilter<"wards"> | number | null
     country_id?: IntNullableFilter<"wards"> | number | null
@@ -10450,6 +10673,9 @@ export namespace Prisma {
   export type wardsOrderByWithRelationInput = {
     ward_name?: SortOrderInput | SortOrder
     ward_code?: SortOrder
+    is_coastal_area?: SortOrderInput | SortOrder
+    coastal_area_type?: SortOrderInput | SortOrder
+    area_from_map?: SortOrderInput | SortOrder
     district_id?: SortOrderInput | SortOrder
     region_id?: SortOrderInput | SortOrder
     country_id?: SortOrderInput | SortOrder
@@ -10466,6 +10692,9 @@ export namespace Prisma {
     OR?: wardsWhereInput[]
     NOT?: wardsWhereInput | wardsWhereInput[]
     ward_name?: StringNullableFilter<"wards"> | string | null
+    is_coastal_area?: BoolNullableFilter<"wards"> | boolean | null
+    coastal_area_type?: StringNullableFilter<"wards"> | string | null
+    area_from_map?: BoolNullableFilter<"wards"> | boolean | null
     district_id?: IntNullableFilter<"wards"> | number | null
     region_id?: IntNullableFilter<"wards"> | number | null
     country_id?: IntNullableFilter<"wards"> | number | null
@@ -10479,6 +10708,9 @@ export namespace Prisma {
   export type wardsOrderByWithAggregationInput = {
     ward_name?: SortOrderInput | SortOrder
     ward_code?: SortOrder
+    is_coastal_area?: SortOrderInput | SortOrder
+    coastal_area_type?: SortOrderInput | SortOrder
+    area_from_map?: SortOrderInput | SortOrder
     district_id?: SortOrderInput | SortOrder
     region_id?: SortOrderInput | SortOrder
     country_id?: SortOrderInput | SortOrder
@@ -10496,6 +10728,9 @@ export namespace Prisma {
     NOT?: wardsScalarWhereWithAggregatesInput | wardsScalarWhereWithAggregatesInput[]
     ward_name?: StringNullableWithAggregatesFilter<"wards"> | string | null
     ward_code?: IntWithAggregatesFilter<"wards"> | number
+    is_coastal_area?: BoolNullableWithAggregatesFilter<"wards"> | boolean | null
+    coastal_area_type?: StringNullableWithAggregatesFilter<"wards"> | string | null
+    area_from_map?: BoolNullableWithAggregatesFilter<"wards"> | boolean | null
     district_id?: IntNullableWithAggregatesFilter<"wards"> | number | null
     region_id?: IntNullableWithAggregatesFilter<"wards"> | number | null
     country_id?: IntNullableWithAggregatesFilter<"wards"> | number | null
@@ -10584,6 +10819,9 @@ export namespace Prisma {
   export type districtsCreateInput = {
     district_name?: string | null
     district_code: number
+    is_coastal_area?: boolean | null
+    coastal_area_type?: string | null
+    area_from_map?: boolean | null
     countries?: countriesCreateNestedOneWithoutDistrictsInput
     general?: generalCreateNestedOneWithoutDistrictsInput
     regions?: regionsCreateNestedOneWithoutDistrictsInput
@@ -10593,6 +10831,9 @@ export namespace Prisma {
   export type districtsUncheckedCreateInput = {
     district_name?: string | null
     district_code: number
+    is_coastal_area?: boolean | null
+    coastal_area_type?: string | null
+    area_from_map?: boolean | null
     general_locations_id?: number | null
     region_id?: number | null
     country_id?: number | null
@@ -10602,6 +10843,9 @@ export namespace Prisma {
   export type districtsUpdateInput = {
     district_name?: NullableStringFieldUpdateOperationsInput | string | null
     district_code?: IntFieldUpdateOperationsInput | number
+    is_coastal_area?: NullableBoolFieldUpdateOperationsInput | boolean | null
+    coastal_area_type?: NullableStringFieldUpdateOperationsInput | string | null
+    area_from_map?: NullableBoolFieldUpdateOperationsInput | boolean | null
     countries?: countriesUpdateOneWithoutDistrictsNestedInput
     general?: generalUpdateOneWithoutDistrictsNestedInput
     regions?: regionsUpdateOneWithoutDistrictsNestedInput
@@ -10611,6 +10855,9 @@ export namespace Prisma {
   export type districtsUncheckedUpdateInput = {
     district_name?: NullableStringFieldUpdateOperationsInput | string | null
     district_code?: IntFieldUpdateOperationsInput | number
+    is_coastal_area?: NullableBoolFieldUpdateOperationsInput | boolean | null
+    coastal_area_type?: NullableStringFieldUpdateOperationsInput | string | null
+    area_from_map?: NullableBoolFieldUpdateOperationsInput | boolean | null
     general_locations_id?: NullableIntFieldUpdateOperationsInput | number | null
     region_id?: NullableIntFieldUpdateOperationsInput | number | null
     country_id?: NullableIntFieldUpdateOperationsInput | number | null
@@ -10620,6 +10867,9 @@ export namespace Prisma {
   export type districtsCreateManyInput = {
     district_name?: string | null
     district_code: number
+    is_coastal_area?: boolean | null
+    coastal_area_type?: string | null
+    area_from_map?: boolean | null
     general_locations_id?: number | null
     region_id?: number | null
     country_id?: number | null
@@ -10628,11 +10878,17 @@ export namespace Prisma {
   export type districtsUpdateManyMutationInput = {
     district_name?: NullableStringFieldUpdateOperationsInput | string | null
     district_code?: IntFieldUpdateOperationsInput | number
+    is_coastal_area?: NullableBoolFieldUpdateOperationsInput | boolean | null
+    coastal_area_type?: NullableStringFieldUpdateOperationsInput | string | null
+    area_from_map?: NullableBoolFieldUpdateOperationsInput | boolean | null
   }
 
   export type districtsUncheckedUpdateManyInput = {
     district_name?: NullableStringFieldUpdateOperationsInput | string | null
     district_code?: IntFieldUpdateOperationsInput | number
+    is_coastal_area?: NullableBoolFieldUpdateOperationsInput | boolean | null
+    coastal_area_type?: NullableStringFieldUpdateOperationsInput | string | null
+    area_from_map?: NullableBoolFieldUpdateOperationsInput | boolean | null
     general_locations_id?: NullableIntFieldUpdateOperationsInput | number | null
     region_id?: NullableIntFieldUpdateOperationsInput | number | null
     country_id?: NullableIntFieldUpdateOperationsInput | number | null
@@ -10737,6 +10993,9 @@ export namespace Prisma {
 
   export type placesCreateInput = {
     place_name?: string | null
+    is_coastal_area?: boolean | null
+    coastal_area_type?: string | null
+    area_from_map?: boolean | null
     ward_id?: number | null
     district_id?: number | null
     region_id?: number | null
@@ -10747,6 +11006,9 @@ export namespace Prisma {
   export type placesUncheckedCreateInput = {
     id?: number
     place_name?: string | null
+    is_coastal_area?: boolean | null
+    coastal_area_type?: string | null
+    area_from_map?: boolean | null
     ward_id?: number | null
     district_id?: number | null
     region_id?: number | null
@@ -10756,6 +11018,9 @@ export namespace Prisma {
 
   export type placesUpdateInput = {
     place_name?: NullableStringFieldUpdateOperationsInput | string | null
+    is_coastal_area?: NullableBoolFieldUpdateOperationsInput | boolean | null
+    coastal_area_type?: NullableStringFieldUpdateOperationsInput | string | null
+    area_from_map?: NullableBoolFieldUpdateOperationsInput | boolean | null
     ward_id?: NullableIntFieldUpdateOperationsInput | number | null
     district_id?: NullableIntFieldUpdateOperationsInput | number | null
     region_id?: NullableIntFieldUpdateOperationsInput | number | null
@@ -10766,6 +11031,9 @@ export namespace Prisma {
   export type placesUncheckedUpdateInput = {
     id?: IntFieldUpdateOperationsInput | number
     place_name?: NullableStringFieldUpdateOperationsInput | string | null
+    is_coastal_area?: NullableBoolFieldUpdateOperationsInput | boolean | null
+    coastal_area_type?: NullableStringFieldUpdateOperationsInput | string | null
+    area_from_map?: NullableBoolFieldUpdateOperationsInput | boolean | null
     ward_id?: NullableIntFieldUpdateOperationsInput | number | null
     district_id?: NullableIntFieldUpdateOperationsInput | number | null
     region_id?: NullableIntFieldUpdateOperationsInput | number | null
@@ -10776,6 +11044,9 @@ export namespace Prisma {
   export type placesCreateManyInput = {
     id?: number
     place_name?: string | null
+    is_coastal_area?: boolean | null
+    coastal_area_type?: string | null
+    area_from_map?: boolean | null
     ward_id?: number | null
     district_id?: number | null
     region_id?: number | null
@@ -10785,6 +11056,9 @@ export namespace Prisma {
 
   export type placesUpdateManyMutationInput = {
     place_name?: NullableStringFieldUpdateOperationsInput | string | null
+    is_coastal_area?: NullableBoolFieldUpdateOperationsInput | boolean | null
+    coastal_area_type?: NullableStringFieldUpdateOperationsInput | string | null
+    area_from_map?: NullableBoolFieldUpdateOperationsInput | boolean | null
     ward_id?: NullableIntFieldUpdateOperationsInput | number | null
     district_id?: NullableIntFieldUpdateOperationsInput | number | null
     region_id?: NullableIntFieldUpdateOperationsInput | number | null
@@ -10794,6 +11068,9 @@ export namespace Prisma {
   export type placesUncheckedUpdateManyInput = {
     id?: IntFieldUpdateOperationsInput | number
     place_name?: NullableStringFieldUpdateOperationsInput | string | null
+    is_coastal_area?: NullableBoolFieldUpdateOperationsInput | boolean | null
+    coastal_area_type?: NullableStringFieldUpdateOperationsInput | string | null
+    area_from_map?: NullableBoolFieldUpdateOperationsInput | boolean | null
     ward_id?: NullableIntFieldUpdateOperationsInput | number | null
     district_id?: NullableIntFieldUpdateOperationsInput | number | null
     region_id?: NullableIntFieldUpdateOperationsInput | number | null
@@ -10804,6 +11081,9 @@ export namespace Prisma {
   export type regionsCreateInput = {
     region_name?: string | null
     region_code: number
+    is_coastal_area?: boolean | null
+    area_from_map?: boolean | null
+    coastal_area_type?: string | null
     districts?: districtsCreateNestedManyWithoutRegionsInput
     countries?: countriesCreateNestedOneWithoutRegionsInput
     general?: generalCreateNestedOneWithoutRegionsInput
@@ -10813,6 +11093,9 @@ export namespace Prisma {
   export type regionsUncheckedCreateInput = {
     region_name?: string | null
     region_code: number
+    is_coastal_area?: boolean | null
+    area_from_map?: boolean | null
+    coastal_area_type?: string | null
     general_locations_id?: number | null
     country_id?: number | null
     districts?: districtsUncheckedCreateNestedManyWithoutRegionsInput
@@ -10822,6 +11105,9 @@ export namespace Prisma {
   export type regionsUpdateInput = {
     region_name?: NullableStringFieldUpdateOperationsInput | string | null
     region_code?: IntFieldUpdateOperationsInput | number
+    is_coastal_area?: NullableBoolFieldUpdateOperationsInput | boolean | null
+    area_from_map?: NullableBoolFieldUpdateOperationsInput | boolean | null
+    coastal_area_type?: NullableStringFieldUpdateOperationsInput | string | null
     districts?: districtsUpdateManyWithoutRegionsNestedInput
     countries?: countriesUpdateOneWithoutRegionsNestedInput
     general?: generalUpdateOneWithoutRegionsNestedInput
@@ -10831,6 +11117,9 @@ export namespace Prisma {
   export type regionsUncheckedUpdateInput = {
     region_name?: NullableStringFieldUpdateOperationsInput | string | null
     region_code?: IntFieldUpdateOperationsInput | number
+    is_coastal_area?: NullableBoolFieldUpdateOperationsInput | boolean | null
+    area_from_map?: NullableBoolFieldUpdateOperationsInput | boolean | null
+    coastal_area_type?: NullableStringFieldUpdateOperationsInput | string | null
     general_locations_id?: NullableIntFieldUpdateOperationsInput | number | null
     country_id?: NullableIntFieldUpdateOperationsInput | number | null
     districts?: districtsUncheckedUpdateManyWithoutRegionsNestedInput
@@ -10840,6 +11129,9 @@ export namespace Prisma {
   export type regionsCreateManyInput = {
     region_name?: string | null
     region_code: number
+    is_coastal_area?: boolean | null
+    area_from_map?: boolean | null
+    coastal_area_type?: string | null
     general_locations_id?: number | null
     country_id?: number | null
   }
@@ -10847,11 +11139,17 @@ export namespace Prisma {
   export type regionsUpdateManyMutationInput = {
     region_name?: NullableStringFieldUpdateOperationsInput | string | null
     region_code?: IntFieldUpdateOperationsInput | number
+    is_coastal_area?: NullableBoolFieldUpdateOperationsInput | boolean | null
+    area_from_map?: NullableBoolFieldUpdateOperationsInput | boolean | null
+    coastal_area_type?: NullableStringFieldUpdateOperationsInput | string | null
   }
 
   export type regionsUncheckedUpdateManyInput = {
     region_name?: NullableStringFieldUpdateOperationsInput | string | null
     region_code?: IntFieldUpdateOperationsInput | number
+    is_coastal_area?: NullableBoolFieldUpdateOperationsInput | boolean | null
+    area_from_map?: NullableBoolFieldUpdateOperationsInput | boolean | null
+    coastal_area_type?: NullableStringFieldUpdateOperationsInput | string | null
     general_locations_id?: NullableIntFieldUpdateOperationsInput | number | null
     country_id?: NullableIntFieldUpdateOperationsInput | number | null
   }
@@ -10915,6 +11213,9 @@ export namespace Prisma {
   export type wardsCreateInput = {
     ward_name?: string | null
     ward_code: number
+    is_coastal_area?: boolean | null
+    coastal_area_type?: string | null
+    area_from_map?: boolean | null
     countries?: countriesCreateNestedOneWithoutWardsInput
     districts?: districtsCreateNestedOneWithoutWardsInput
     general?: generalCreateNestedOneWithoutWardsInput
@@ -10924,6 +11225,9 @@ export namespace Prisma {
   export type wardsUncheckedCreateInput = {
     ward_name?: string | null
     ward_code: number
+    is_coastal_area?: boolean | null
+    coastal_area_type?: string | null
+    area_from_map?: boolean | null
     district_id?: number | null
     region_id?: number | null
     country_id?: number | null
@@ -10933,6 +11237,9 @@ export namespace Prisma {
   export type wardsUpdateInput = {
     ward_name?: NullableStringFieldUpdateOperationsInput | string | null
     ward_code?: IntFieldUpdateOperationsInput | number
+    is_coastal_area?: NullableBoolFieldUpdateOperationsInput | boolean | null
+    coastal_area_type?: NullableStringFieldUpdateOperationsInput | string | null
+    area_from_map?: NullableBoolFieldUpdateOperationsInput | boolean | null
     countries?: countriesUpdateOneWithoutWardsNestedInput
     districts?: districtsUpdateOneWithoutWardsNestedInput
     general?: generalUpdateOneWithoutWardsNestedInput
@@ -10942,6 +11249,9 @@ export namespace Prisma {
   export type wardsUncheckedUpdateInput = {
     ward_name?: NullableStringFieldUpdateOperationsInput | string | null
     ward_code?: IntFieldUpdateOperationsInput | number
+    is_coastal_area?: NullableBoolFieldUpdateOperationsInput | boolean | null
+    coastal_area_type?: NullableStringFieldUpdateOperationsInput | string | null
+    area_from_map?: NullableBoolFieldUpdateOperationsInput | boolean | null
     district_id?: NullableIntFieldUpdateOperationsInput | number | null
     region_id?: NullableIntFieldUpdateOperationsInput | number | null
     country_id?: NullableIntFieldUpdateOperationsInput | number | null
@@ -10951,6 +11261,9 @@ export namespace Prisma {
   export type wardsCreateManyInput = {
     ward_name?: string | null
     ward_code: number
+    is_coastal_area?: boolean | null
+    coastal_area_type?: string | null
+    area_from_map?: boolean | null
     district_id?: number | null
     region_id?: number | null
     country_id?: number | null
@@ -10960,11 +11273,17 @@ export namespace Prisma {
   export type wardsUpdateManyMutationInput = {
     ward_name?: NullableStringFieldUpdateOperationsInput | string | null
     ward_code?: IntFieldUpdateOperationsInput | number
+    is_coastal_area?: NullableBoolFieldUpdateOperationsInput | boolean | null
+    coastal_area_type?: NullableStringFieldUpdateOperationsInput | string | null
+    area_from_map?: NullableBoolFieldUpdateOperationsInput | boolean | null
   }
 
   export type wardsUncheckedUpdateManyInput = {
     ward_name?: NullableStringFieldUpdateOperationsInput | string | null
     ward_code?: IntFieldUpdateOperationsInput | number
+    is_coastal_area?: NullableBoolFieldUpdateOperationsInput | boolean | null
+    coastal_area_type?: NullableStringFieldUpdateOperationsInput | string | null
+    area_from_map?: NullableBoolFieldUpdateOperationsInput | boolean | null
     district_id?: NullableIntFieldUpdateOperationsInput | number | null
     region_id?: NullableIntFieldUpdateOperationsInput | number | null
     country_id?: NullableIntFieldUpdateOperationsInput | number | null
@@ -11168,6 +11487,11 @@ export namespace Prisma {
     _max?: NestedIntNullableFilter<$PrismaModel>
   }
 
+  export type BoolNullableFilter<$PrismaModel = never> = {
+    equals?: boolean | BooleanFieldRefInput<$PrismaModel> | null
+    not?: NestedBoolNullableFilter<$PrismaModel> | boolean | null
+  }
+
   export type CountriesNullableScalarRelationFilter = {
     is?: countriesWhereInput | null
     isNot?: countriesWhereInput | null
@@ -11186,6 +11510,9 @@ export namespace Prisma {
   export type districtsCountOrderByAggregateInput = {
     district_name?: SortOrder
     district_code?: SortOrder
+    is_coastal_area?: SortOrder
+    coastal_area_type?: SortOrder
+    area_from_map?: SortOrder
     general_locations_id?: SortOrder
     region_id?: SortOrder
     country_id?: SortOrder
@@ -11201,6 +11528,9 @@ export namespace Prisma {
   export type districtsMaxOrderByAggregateInput = {
     district_name?: SortOrder
     district_code?: SortOrder
+    is_coastal_area?: SortOrder
+    coastal_area_type?: SortOrder
+    area_from_map?: SortOrder
     general_locations_id?: SortOrder
     region_id?: SortOrder
     country_id?: SortOrder
@@ -11209,6 +11539,9 @@ export namespace Prisma {
   export type districtsMinOrderByAggregateInput = {
     district_name?: SortOrder
     district_code?: SortOrder
+    is_coastal_area?: SortOrder
+    coastal_area_type?: SortOrder
+    area_from_map?: SortOrder
     general_locations_id?: SortOrder
     region_id?: SortOrder
     country_id?: SortOrder
@@ -11219,6 +11552,14 @@ export namespace Prisma {
     general_locations_id?: SortOrder
     region_id?: SortOrder
     country_id?: SortOrder
+  }
+
+  export type BoolNullableWithAggregatesFilter<$PrismaModel = never> = {
+    equals?: boolean | BooleanFieldRefInput<$PrismaModel> | null
+    not?: NestedBoolNullableWithAggregatesFilter<$PrismaModel> | boolean | null
+    _count?: NestedIntNullableFilter<$PrismaModel>
+    _min?: NestedBoolNullableFilter<$PrismaModel>
+    _max?: NestedBoolNullableFilter<$PrismaModel>
   }
 
   export type PlacesListRelationFilter = {
@@ -11286,6 +11627,9 @@ export namespace Prisma {
   export type placesCountOrderByAggregateInput = {
     id?: SortOrder
     place_name?: SortOrder
+    is_coastal_area?: SortOrder
+    coastal_area_type?: SortOrder
+    area_from_map?: SortOrder
     ward_id?: SortOrder
     district_id?: SortOrder
     region_id?: SortOrder
@@ -11305,6 +11649,9 @@ export namespace Prisma {
   export type placesMaxOrderByAggregateInput = {
     id?: SortOrder
     place_name?: SortOrder
+    is_coastal_area?: SortOrder
+    coastal_area_type?: SortOrder
+    area_from_map?: SortOrder
     ward_id?: SortOrder
     district_id?: SortOrder
     region_id?: SortOrder
@@ -11315,6 +11662,9 @@ export namespace Prisma {
   export type placesMinOrderByAggregateInput = {
     id?: SortOrder
     place_name?: SortOrder
+    is_coastal_area?: SortOrder
+    coastal_area_type?: SortOrder
+    area_from_map?: SortOrder
     ward_id?: SortOrder
     district_id?: SortOrder
     region_id?: SortOrder
@@ -11334,6 +11684,9 @@ export namespace Prisma {
   export type regionsCountOrderByAggregateInput = {
     region_name?: SortOrder
     region_code?: SortOrder
+    is_coastal_area?: SortOrder
+    area_from_map?: SortOrder
+    coastal_area_type?: SortOrder
     general_locations_id?: SortOrder
     country_id?: SortOrder
   }
@@ -11347,6 +11700,9 @@ export namespace Prisma {
   export type regionsMaxOrderByAggregateInput = {
     region_name?: SortOrder
     region_code?: SortOrder
+    is_coastal_area?: SortOrder
+    area_from_map?: SortOrder
+    coastal_area_type?: SortOrder
     general_locations_id?: SortOrder
     country_id?: SortOrder
   }
@@ -11354,6 +11710,9 @@ export namespace Prisma {
   export type regionsMinOrderByAggregateInput = {
     region_name?: SortOrder
     region_code?: SortOrder
+    is_coastal_area?: SortOrder
+    area_from_map?: SortOrder
+    coastal_area_type?: SortOrder
     general_locations_id?: SortOrder
     country_id?: SortOrder
   }
@@ -11406,6 +11765,9 @@ export namespace Prisma {
   export type wardsCountOrderByAggregateInput = {
     ward_name?: SortOrder
     ward_code?: SortOrder
+    is_coastal_area?: SortOrder
+    coastal_area_type?: SortOrder
+    area_from_map?: SortOrder
     district_id?: SortOrder
     region_id?: SortOrder
     country_id?: SortOrder
@@ -11423,6 +11785,9 @@ export namespace Prisma {
   export type wardsMaxOrderByAggregateInput = {
     ward_name?: SortOrder
     ward_code?: SortOrder
+    is_coastal_area?: SortOrder
+    coastal_area_type?: SortOrder
+    area_from_map?: SortOrder
     district_id?: SortOrder
     region_id?: SortOrder
     country_id?: SortOrder
@@ -11432,6 +11797,9 @@ export namespace Prisma {
   export type wardsMinOrderByAggregateInput = {
     ward_name?: SortOrder
     ward_code?: SortOrder
+    is_coastal_area?: SortOrder
+    coastal_area_type?: SortOrder
+    area_from_map?: SortOrder
     district_id?: SortOrder
     region_id?: SortOrder
     country_id?: SortOrder
@@ -11626,6 +11994,10 @@ export namespace Prisma {
     connectOrCreate?: wardsCreateOrConnectWithoutDistrictsInput | wardsCreateOrConnectWithoutDistrictsInput[]
     createMany?: wardsCreateManyDistrictsInputEnvelope
     connect?: wardsWhereUniqueInput | wardsWhereUniqueInput[]
+  }
+
+  export type NullableBoolFieldUpdateOperationsInput = {
+    set?: boolean | null
   }
 
   export type countriesUpdateOneWithoutDistrictsNestedInput = {
@@ -12188,9 +12560,25 @@ export namespace Prisma {
     not?: NestedFloatNullableFilter<$PrismaModel> | number | null
   }
 
+  export type NestedBoolNullableFilter<$PrismaModel = never> = {
+    equals?: boolean | BooleanFieldRefInput<$PrismaModel> | null
+    not?: NestedBoolNullableFilter<$PrismaModel> | boolean | null
+  }
+
+  export type NestedBoolNullableWithAggregatesFilter<$PrismaModel = never> = {
+    equals?: boolean | BooleanFieldRefInput<$PrismaModel> | null
+    not?: NestedBoolNullableWithAggregatesFilter<$PrismaModel> | boolean | null
+    _count?: NestedIntNullableFilter<$PrismaModel>
+    _min?: NestedBoolNullableFilter<$PrismaModel>
+    _max?: NestedBoolNullableFilter<$PrismaModel>
+  }
+
   export type districtsCreateWithoutCountriesInput = {
     district_name?: string | null
     district_code: number
+    is_coastal_area?: boolean | null
+    coastal_area_type?: string | null
+    area_from_map?: boolean | null
     general?: generalCreateNestedOneWithoutDistrictsInput
     regions?: regionsCreateNestedOneWithoutDistrictsInput
     wards?: wardsCreateNestedManyWithoutDistrictsInput
@@ -12199,6 +12587,9 @@ export namespace Prisma {
   export type districtsUncheckedCreateWithoutCountriesInput = {
     district_name?: string | null
     district_code: number
+    is_coastal_area?: boolean | null
+    coastal_area_type?: string | null
+    area_from_map?: boolean | null
     general_locations_id?: number | null
     region_id?: number | null
     wards?: wardsUncheckedCreateNestedManyWithoutDistrictsInput
@@ -12217,6 +12608,9 @@ export namespace Prisma {
   export type regionsCreateWithoutCountriesInput = {
     region_name?: string | null
     region_code: number
+    is_coastal_area?: boolean | null
+    area_from_map?: boolean | null
+    coastal_area_type?: string | null
     districts?: districtsCreateNestedManyWithoutRegionsInput
     general?: generalCreateNestedOneWithoutRegionsInput
     wards?: wardsCreateNestedManyWithoutRegionsInput
@@ -12225,6 +12619,9 @@ export namespace Prisma {
   export type regionsUncheckedCreateWithoutCountriesInput = {
     region_name?: string | null
     region_code: number
+    is_coastal_area?: boolean | null
+    area_from_map?: boolean | null
+    coastal_area_type?: string | null
     general_locations_id?: number | null
     districts?: districtsUncheckedCreateNestedManyWithoutRegionsInput
     wards?: wardsUncheckedCreateNestedManyWithoutRegionsInput
@@ -12243,6 +12640,9 @@ export namespace Prisma {
   export type wardsCreateWithoutCountriesInput = {
     ward_name?: string | null
     ward_code: number
+    is_coastal_area?: boolean | null
+    coastal_area_type?: string | null
+    area_from_map?: boolean | null
     districts?: districtsCreateNestedOneWithoutWardsInput
     general?: generalCreateNestedOneWithoutWardsInput
     regions?: regionsCreateNestedOneWithoutWardsInput
@@ -12251,6 +12651,9 @@ export namespace Prisma {
   export type wardsUncheckedCreateWithoutCountriesInput = {
     ward_name?: string | null
     ward_code: number
+    is_coastal_area?: boolean | null
+    coastal_area_type?: string | null
+    area_from_map?: boolean | null
     district_id?: number | null
     region_id?: number | null
     general_locations_id?: number | null
@@ -12288,6 +12691,9 @@ export namespace Prisma {
     NOT?: districtsScalarWhereInput | districtsScalarWhereInput[]
     district_name?: StringNullableFilter<"districts"> | string | null
     district_code?: IntFilter<"districts"> | number
+    is_coastal_area?: BoolNullableFilter<"districts"> | boolean | null
+    coastal_area_type?: StringNullableFilter<"districts"> | string | null
+    area_from_map?: BoolNullableFilter<"districts"> | boolean | null
     general_locations_id?: IntNullableFilter<"districts"> | number | null
     region_id?: IntNullableFilter<"districts"> | number | null
     country_id?: IntNullableFilter<"districts"> | number | null
@@ -12315,6 +12721,9 @@ export namespace Prisma {
     NOT?: regionsScalarWhereInput | regionsScalarWhereInput[]
     region_name?: StringNullableFilter<"regions"> | string | null
     region_code?: IntFilter<"regions"> | number
+    is_coastal_area?: BoolNullableFilter<"regions"> | boolean | null
+    area_from_map?: BoolNullableFilter<"regions"> | boolean | null
+    coastal_area_type?: StringNullableFilter<"regions"> | string | null
     general_locations_id?: IntNullableFilter<"regions"> | number | null
     country_id?: IntNullableFilter<"regions"> | number | null
   }
@@ -12341,6 +12750,9 @@ export namespace Prisma {
     NOT?: wardsScalarWhereInput | wardsScalarWhereInput[]
     ward_name?: StringNullableFilter<"wards"> | string | null
     ward_code?: IntFilter<"wards"> | number
+    is_coastal_area?: BoolNullableFilter<"wards"> | boolean | null
+    coastal_area_type?: StringNullableFilter<"wards"> | string | null
+    area_from_map?: BoolNullableFilter<"wards"> | boolean | null
     district_id?: IntNullableFilter<"wards"> | number | null
     region_id?: IntNullableFilter<"wards"> | number | null
     country_id?: IntNullableFilter<"wards"> | number | null
@@ -12412,6 +12824,9 @@ export namespace Prisma {
   export type regionsCreateWithoutDistrictsInput = {
     region_name?: string | null
     region_code: number
+    is_coastal_area?: boolean | null
+    area_from_map?: boolean | null
+    coastal_area_type?: string | null
     countries?: countriesCreateNestedOneWithoutRegionsInput
     general?: generalCreateNestedOneWithoutRegionsInput
     wards?: wardsCreateNestedManyWithoutRegionsInput
@@ -12420,6 +12835,9 @@ export namespace Prisma {
   export type regionsUncheckedCreateWithoutDistrictsInput = {
     region_name?: string | null
     region_code: number
+    is_coastal_area?: boolean | null
+    area_from_map?: boolean | null
+    coastal_area_type?: string | null
     general_locations_id?: number | null
     country_id?: number | null
     wards?: wardsUncheckedCreateNestedManyWithoutRegionsInput
@@ -12433,6 +12851,9 @@ export namespace Prisma {
   export type wardsCreateWithoutDistrictsInput = {
     ward_name?: string | null
     ward_code: number
+    is_coastal_area?: boolean | null
+    coastal_area_type?: string | null
+    area_from_map?: boolean | null
     countries?: countriesCreateNestedOneWithoutWardsInput
     general?: generalCreateNestedOneWithoutWardsInput
     regions?: regionsCreateNestedOneWithoutWardsInput
@@ -12441,6 +12862,9 @@ export namespace Prisma {
   export type wardsUncheckedCreateWithoutDistrictsInput = {
     ward_name?: string | null
     ward_code: number
+    is_coastal_area?: boolean | null
+    coastal_area_type?: string | null
+    area_from_map?: boolean | null
     region_id?: number | null
     country_id?: number | null
     general_locations_id?: number | null
@@ -12544,6 +12968,9 @@ export namespace Prisma {
   export type regionsUpdateWithoutDistrictsInput = {
     region_name?: NullableStringFieldUpdateOperationsInput | string | null
     region_code?: IntFieldUpdateOperationsInput | number
+    is_coastal_area?: NullableBoolFieldUpdateOperationsInput | boolean | null
+    area_from_map?: NullableBoolFieldUpdateOperationsInput | boolean | null
+    coastal_area_type?: NullableStringFieldUpdateOperationsInput | string | null
     countries?: countriesUpdateOneWithoutRegionsNestedInput
     general?: generalUpdateOneWithoutRegionsNestedInput
     wards?: wardsUpdateManyWithoutRegionsNestedInput
@@ -12552,6 +12979,9 @@ export namespace Prisma {
   export type regionsUncheckedUpdateWithoutDistrictsInput = {
     region_name?: NullableStringFieldUpdateOperationsInput | string | null
     region_code?: IntFieldUpdateOperationsInput | number
+    is_coastal_area?: NullableBoolFieldUpdateOperationsInput | boolean | null
+    area_from_map?: NullableBoolFieldUpdateOperationsInput | boolean | null
+    coastal_area_type?: NullableStringFieldUpdateOperationsInput | string | null
     general_locations_id?: NullableIntFieldUpdateOperationsInput | number | null
     country_id?: NullableIntFieldUpdateOperationsInput | number | null
     wards?: wardsUncheckedUpdateManyWithoutRegionsNestedInput
@@ -12576,6 +13006,9 @@ export namespace Prisma {
   export type districtsCreateWithoutGeneralInput = {
     district_name?: string | null
     district_code: number
+    is_coastal_area?: boolean | null
+    coastal_area_type?: string | null
+    area_from_map?: boolean | null
     countries?: countriesCreateNestedOneWithoutDistrictsInput
     regions?: regionsCreateNestedOneWithoutDistrictsInput
     wards?: wardsCreateNestedManyWithoutDistrictsInput
@@ -12584,6 +13017,9 @@ export namespace Prisma {
   export type districtsUncheckedCreateWithoutGeneralInput = {
     district_name?: string | null
     district_code: number
+    is_coastal_area?: boolean | null
+    coastal_area_type?: string | null
+    area_from_map?: boolean | null
     region_id?: number | null
     country_id?: number | null
     wards?: wardsUncheckedCreateNestedManyWithoutDistrictsInput
@@ -12601,6 +13037,9 @@ export namespace Prisma {
 
   export type placesCreateWithoutGeneralInput = {
     place_name?: string | null
+    is_coastal_area?: boolean | null
+    coastal_area_type?: string | null
+    area_from_map?: boolean | null
     ward_id?: number | null
     district_id?: number | null
     region_id?: number | null
@@ -12610,6 +13049,9 @@ export namespace Prisma {
   export type placesUncheckedCreateWithoutGeneralInput = {
     id?: number
     place_name?: string | null
+    is_coastal_area?: boolean | null
+    coastal_area_type?: string | null
+    area_from_map?: boolean | null
     ward_id?: number | null
     district_id?: number | null
     region_id?: number | null
@@ -12629,6 +13071,9 @@ export namespace Prisma {
   export type regionsCreateWithoutGeneralInput = {
     region_name?: string | null
     region_code: number
+    is_coastal_area?: boolean | null
+    area_from_map?: boolean | null
+    coastal_area_type?: string | null
     districts?: districtsCreateNestedManyWithoutRegionsInput
     countries?: countriesCreateNestedOneWithoutRegionsInput
     wards?: wardsCreateNestedManyWithoutRegionsInput
@@ -12637,6 +13082,9 @@ export namespace Prisma {
   export type regionsUncheckedCreateWithoutGeneralInput = {
     region_name?: string | null
     region_code: number
+    is_coastal_area?: boolean | null
+    area_from_map?: boolean | null
+    coastal_area_type?: string | null
     country_id?: number | null
     districts?: districtsUncheckedCreateNestedManyWithoutRegionsInput
     wards?: wardsUncheckedCreateNestedManyWithoutRegionsInput
@@ -12655,6 +13103,9 @@ export namespace Prisma {
   export type wardsCreateWithoutGeneralInput = {
     ward_name?: string | null
     ward_code: number
+    is_coastal_area?: boolean | null
+    coastal_area_type?: string | null
+    area_from_map?: boolean | null
     countries?: countriesCreateNestedOneWithoutWardsInput
     districts?: districtsCreateNestedOneWithoutWardsInput
     regions?: regionsCreateNestedOneWithoutWardsInput
@@ -12663,6 +13114,9 @@ export namespace Prisma {
   export type wardsUncheckedCreateWithoutGeneralInput = {
     ward_name?: string | null
     ward_code: number
+    is_coastal_area?: boolean | null
+    coastal_area_type?: string | null
+    area_from_map?: boolean | null
     district_id?: number | null
     region_id?: number | null
     country_id?: number | null
@@ -12716,6 +13170,9 @@ export namespace Prisma {
     NOT?: placesScalarWhereInput | placesScalarWhereInput[]
     id?: IntFilter<"places"> | number
     place_name?: StringNullableFilter<"places"> | string | null
+    is_coastal_area?: BoolNullableFilter<"places"> | boolean | null
+    coastal_area_type?: StringNullableFilter<"places"> | string | null
+    area_from_map?: BoolNullableFilter<"places"> | boolean | null
     ward_id?: IntNullableFilter<"places"> | number | null
     district_id?: IntNullableFilter<"places"> | number | null
     region_id?: IntNullableFilter<"places"> | number | null
@@ -12832,6 +13289,9 @@ export namespace Prisma {
   export type districtsCreateWithoutRegionsInput = {
     district_name?: string | null
     district_code: number
+    is_coastal_area?: boolean | null
+    coastal_area_type?: string | null
+    area_from_map?: boolean | null
     countries?: countriesCreateNestedOneWithoutDistrictsInput
     general?: generalCreateNestedOneWithoutDistrictsInput
     wards?: wardsCreateNestedManyWithoutDistrictsInput
@@ -12840,6 +13300,9 @@ export namespace Prisma {
   export type districtsUncheckedCreateWithoutRegionsInput = {
     district_name?: string | null
     district_code: number
+    is_coastal_area?: boolean | null
+    coastal_area_type?: string | null
+    area_from_map?: boolean | null
     general_locations_id?: number | null
     country_id?: number | null
     wards?: wardsUncheckedCreateNestedManyWithoutDistrictsInput
@@ -12920,6 +13383,9 @@ export namespace Prisma {
   export type wardsCreateWithoutRegionsInput = {
     ward_name?: string | null
     ward_code: number
+    is_coastal_area?: boolean | null
+    coastal_area_type?: string | null
+    area_from_map?: boolean | null
     countries?: countriesCreateNestedOneWithoutWardsInput
     districts?: districtsCreateNestedOneWithoutWardsInput
     general?: generalCreateNestedOneWithoutWardsInput
@@ -12928,6 +13394,9 @@ export namespace Prisma {
   export type wardsUncheckedCreateWithoutRegionsInput = {
     ward_name?: string | null
     ward_code: number
+    is_coastal_area?: boolean | null
+    coastal_area_type?: string | null
+    area_from_map?: boolean | null
     district_id?: number | null
     country_id?: number | null
     general_locations_id?: number | null
@@ -13080,6 +13549,9 @@ export namespace Prisma {
   export type districtsCreateWithoutWardsInput = {
     district_name?: string | null
     district_code: number
+    is_coastal_area?: boolean | null
+    coastal_area_type?: string | null
+    area_from_map?: boolean | null
     countries?: countriesCreateNestedOneWithoutDistrictsInput
     general?: generalCreateNestedOneWithoutDistrictsInput
     regions?: regionsCreateNestedOneWithoutDistrictsInput
@@ -13088,6 +13560,9 @@ export namespace Prisma {
   export type districtsUncheckedCreateWithoutWardsInput = {
     district_name?: string | null
     district_code: number
+    is_coastal_area?: boolean | null
+    coastal_area_type?: string | null
+    area_from_map?: boolean | null
     general_locations_id?: number | null
     region_id?: number | null
     country_id?: number | null
@@ -13135,6 +13610,9 @@ export namespace Prisma {
   export type regionsCreateWithoutWardsInput = {
     region_name?: string | null
     region_code: number
+    is_coastal_area?: boolean | null
+    area_from_map?: boolean | null
+    coastal_area_type?: string | null
     districts?: districtsCreateNestedManyWithoutRegionsInput
     countries?: countriesCreateNestedOneWithoutRegionsInput
     general?: generalCreateNestedOneWithoutRegionsInput
@@ -13143,6 +13621,9 @@ export namespace Prisma {
   export type regionsUncheckedCreateWithoutWardsInput = {
     region_name?: string | null
     region_code: number
+    is_coastal_area?: boolean | null
+    area_from_map?: boolean | null
+    coastal_area_type?: string | null
     general_locations_id?: number | null
     country_id?: number | null
     districts?: districtsUncheckedCreateNestedManyWithoutRegionsInput
@@ -13201,6 +13682,9 @@ export namespace Prisma {
   export type districtsUpdateWithoutWardsInput = {
     district_name?: NullableStringFieldUpdateOperationsInput | string | null
     district_code?: IntFieldUpdateOperationsInput | number
+    is_coastal_area?: NullableBoolFieldUpdateOperationsInput | boolean | null
+    coastal_area_type?: NullableStringFieldUpdateOperationsInput | string | null
+    area_from_map?: NullableBoolFieldUpdateOperationsInput | boolean | null
     countries?: countriesUpdateOneWithoutDistrictsNestedInput
     general?: generalUpdateOneWithoutDistrictsNestedInput
     regions?: regionsUpdateOneWithoutDistrictsNestedInput
@@ -13209,6 +13693,9 @@ export namespace Prisma {
   export type districtsUncheckedUpdateWithoutWardsInput = {
     district_name?: NullableStringFieldUpdateOperationsInput | string | null
     district_code?: IntFieldUpdateOperationsInput | number
+    is_coastal_area?: NullableBoolFieldUpdateOperationsInput | boolean | null
+    coastal_area_type?: NullableStringFieldUpdateOperationsInput | string | null
+    area_from_map?: NullableBoolFieldUpdateOperationsInput | boolean | null
     general_locations_id?: NullableIntFieldUpdateOperationsInput | number | null
     region_id?: NullableIntFieldUpdateOperationsInput | number | null
     country_id?: NullableIntFieldUpdateOperationsInput | number | null
@@ -13268,6 +13755,9 @@ export namespace Prisma {
   export type regionsUpdateWithoutWardsInput = {
     region_name?: NullableStringFieldUpdateOperationsInput | string | null
     region_code?: IntFieldUpdateOperationsInput | number
+    is_coastal_area?: NullableBoolFieldUpdateOperationsInput | boolean | null
+    area_from_map?: NullableBoolFieldUpdateOperationsInput | boolean | null
+    coastal_area_type?: NullableStringFieldUpdateOperationsInput | string | null
     districts?: districtsUpdateManyWithoutRegionsNestedInput
     countries?: countriesUpdateOneWithoutRegionsNestedInput
     general?: generalUpdateOneWithoutRegionsNestedInput
@@ -13276,6 +13766,9 @@ export namespace Prisma {
   export type regionsUncheckedUpdateWithoutWardsInput = {
     region_name?: NullableStringFieldUpdateOperationsInput | string | null
     region_code?: IntFieldUpdateOperationsInput | number
+    is_coastal_area?: NullableBoolFieldUpdateOperationsInput | boolean | null
+    area_from_map?: NullableBoolFieldUpdateOperationsInput | boolean | null
+    coastal_area_type?: NullableStringFieldUpdateOperationsInput | string | null
     general_locations_id?: NullableIntFieldUpdateOperationsInput | number | null
     country_id?: NullableIntFieldUpdateOperationsInput | number | null
     districts?: districtsUncheckedUpdateManyWithoutRegionsNestedInput
@@ -13284,6 +13777,9 @@ export namespace Prisma {
   export type districtsCreateManyCountriesInput = {
     district_name?: string | null
     district_code: number
+    is_coastal_area?: boolean | null
+    coastal_area_type?: string | null
+    area_from_map?: boolean | null
     general_locations_id?: number | null
     region_id?: number | null
   }
@@ -13291,12 +13787,18 @@ export namespace Prisma {
   export type regionsCreateManyCountriesInput = {
     region_name?: string | null
     region_code: number
+    is_coastal_area?: boolean | null
+    area_from_map?: boolean | null
+    coastal_area_type?: string | null
     general_locations_id?: number | null
   }
 
   export type wardsCreateManyCountriesInput = {
     ward_name?: string | null
     ward_code: number
+    is_coastal_area?: boolean | null
+    coastal_area_type?: string | null
+    area_from_map?: boolean | null
     district_id?: number | null
     region_id?: number | null
     general_locations_id?: number | null
@@ -13305,6 +13807,9 @@ export namespace Prisma {
   export type districtsUpdateWithoutCountriesInput = {
     district_name?: NullableStringFieldUpdateOperationsInput | string | null
     district_code?: IntFieldUpdateOperationsInput | number
+    is_coastal_area?: NullableBoolFieldUpdateOperationsInput | boolean | null
+    coastal_area_type?: NullableStringFieldUpdateOperationsInput | string | null
+    area_from_map?: NullableBoolFieldUpdateOperationsInput | boolean | null
     general?: generalUpdateOneWithoutDistrictsNestedInput
     regions?: regionsUpdateOneWithoutDistrictsNestedInput
     wards?: wardsUpdateManyWithoutDistrictsNestedInput
@@ -13313,6 +13818,9 @@ export namespace Prisma {
   export type districtsUncheckedUpdateWithoutCountriesInput = {
     district_name?: NullableStringFieldUpdateOperationsInput | string | null
     district_code?: IntFieldUpdateOperationsInput | number
+    is_coastal_area?: NullableBoolFieldUpdateOperationsInput | boolean | null
+    coastal_area_type?: NullableStringFieldUpdateOperationsInput | string | null
+    area_from_map?: NullableBoolFieldUpdateOperationsInput | boolean | null
     general_locations_id?: NullableIntFieldUpdateOperationsInput | number | null
     region_id?: NullableIntFieldUpdateOperationsInput | number | null
     wards?: wardsUncheckedUpdateManyWithoutDistrictsNestedInput
@@ -13321,6 +13829,9 @@ export namespace Prisma {
   export type districtsUncheckedUpdateManyWithoutCountriesInput = {
     district_name?: NullableStringFieldUpdateOperationsInput | string | null
     district_code?: IntFieldUpdateOperationsInput | number
+    is_coastal_area?: NullableBoolFieldUpdateOperationsInput | boolean | null
+    coastal_area_type?: NullableStringFieldUpdateOperationsInput | string | null
+    area_from_map?: NullableBoolFieldUpdateOperationsInput | boolean | null
     general_locations_id?: NullableIntFieldUpdateOperationsInput | number | null
     region_id?: NullableIntFieldUpdateOperationsInput | number | null
   }
@@ -13328,6 +13839,9 @@ export namespace Prisma {
   export type regionsUpdateWithoutCountriesInput = {
     region_name?: NullableStringFieldUpdateOperationsInput | string | null
     region_code?: IntFieldUpdateOperationsInput | number
+    is_coastal_area?: NullableBoolFieldUpdateOperationsInput | boolean | null
+    area_from_map?: NullableBoolFieldUpdateOperationsInput | boolean | null
+    coastal_area_type?: NullableStringFieldUpdateOperationsInput | string | null
     districts?: districtsUpdateManyWithoutRegionsNestedInput
     general?: generalUpdateOneWithoutRegionsNestedInput
     wards?: wardsUpdateManyWithoutRegionsNestedInput
@@ -13336,6 +13850,9 @@ export namespace Prisma {
   export type regionsUncheckedUpdateWithoutCountriesInput = {
     region_name?: NullableStringFieldUpdateOperationsInput | string | null
     region_code?: IntFieldUpdateOperationsInput | number
+    is_coastal_area?: NullableBoolFieldUpdateOperationsInput | boolean | null
+    area_from_map?: NullableBoolFieldUpdateOperationsInput | boolean | null
+    coastal_area_type?: NullableStringFieldUpdateOperationsInput | string | null
     general_locations_id?: NullableIntFieldUpdateOperationsInput | number | null
     districts?: districtsUncheckedUpdateManyWithoutRegionsNestedInput
     wards?: wardsUncheckedUpdateManyWithoutRegionsNestedInput
@@ -13344,12 +13861,18 @@ export namespace Prisma {
   export type regionsUncheckedUpdateManyWithoutCountriesInput = {
     region_name?: NullableStringFieldUpdateOperationsInput | string | null
     region_code?: IntFieldUpdateOperationsInput | number
+    is_coastal_area?: NullableBoolFieldUpdateOperationsInput | boolean | null
+    area_from_map?: NullableBoolFieldUpdateOperationsInput | boolean | null
+    coastal_area_type?: NullableStringFieldUpdateOperationsInput | string | null
     general_locations_id?: NullableIntFieldUpdateOperationsInput | number | null
   }
 
   export type wardsUpdateWithoutCountriesInput = {
     ward_name?: NullableStringFieldUpdateOperationsInput | string | null
     ward_code?: IntFieldUpdateOperationsInput | number
+    is_coastal_area?: NullableBoolFieldUpdateOperationsInput | boolean | null
+    coastal_area_type?: NullableStringFieldUpdateOperationsInput | string | null
+    area_from_map?: NullableBoolFieldUpdateOperationsInput | boolean | null
     districts?: districtsUpdateOneWithoutWardsNestedInput
     general?: generalUpdateOneWithoutWardsNestedInput
     regions?: regionsUpdateOneWithoutWardsNestedInput
@@ -13358,6 +13881,9 @@ export namespace Prisma {
   export type wardsUncheckedUpdateWithoutCountriesInput = {
     ward_name?: NullableStringFieldUpdateOperationsInput | string | null
     ward_code?: IntFieldUpdateOperationsInput | number
+    is_coastal_area?: NullableBoolFieldUpdateOperationsInput | boolean | null
+    coastal_area_type?: NullableStringFieldUpdateOperationsInput | string | null
+    area_from_map?: NullableBoolFieldUpdateOperationsInput | boolean | null
     district_id?: NullableIntFieldUpdateOperationsInput | number | null
     region_id?: NullableIntFieldUpdateOperationsInput | number | null
     general_locations_id?: NullableIntFieldUpdateOperationsInput | number | null
@@ -13366,6 +13892,9 @@ export namespace Prisma {
   export type wardsUncheckedUpdateManyWithoutCountriesInput = {
     ward_name?: NullableStringFieldUpdateOperationsInput | string | null
     ward_code?: IntFieldUpdateOperationsInput | number
+    is_coastal_area?: NullableBoolFieldUpdateOperationsInput | boolean | null
+    coastal_area_type?: NullableStringFieldUpdateOperationsInput | string | null
+    area_from_map?: NullableBoolFieldUpdateOperationsInput | boolean | null
     district_id?: NullableIntFieldUpdateOperationsInput | number | null
     region_id?: NullableIntFieldUpdateOperationsInput | number | null
     general_locations_id?: NullableIntFieldUpdateOperationsInput | number | null
@@ -13374,6 +13903,9 @@ export namespace Prisma {
   export type wardsCreateManyDistrictsInput = {
     ward_name?: string | null
     ward_code: number
+    is_coastal_area?: boolean | null
+    coastal_area_type?: string | null
+    area_from_map?: boolean | null
     region_id?: number | null
     country_id?: number | null
     general_locations_id?: number | null
@@ -13382,6 +13914,9 @@ export namespace Prisma {
   export type wardsUpdateWithoutDistrictsInput = {
     ward_name?: NullableStringFieldUpdateOperationsInput | string | null
     ward_code?: IntFieldUpdateOperationsInput | number
+    is_coastal_area?: NullableBoolFieldUpdateOperationsInput | boolean | null
+    coastal_area_type?: NullableStringFieldUpdateOperationsInput | string | null
+    area_from_map?: NullableBoolFieldUpdateOperationsInput | boolean | null
     countries?: countriesUpdateOneWithoutWardsNestedInput
     general?: generalUpdateOneWithoutWardsNestedInput
     regions?: regionsUpdateOneWithoutWardsNestedInput
@@ -13390,6 +13925,9 @@ export namespace Prisma {
   export type wardsUncheckedUpdateWithoutDistrictsInput = {
     ward_name?: NullableStringFieldUpdateOperationsInput | string | null
     ward_code?: IntFieldUpdateOperationsInput | number
+    is_coastal_area?: NullableBoolFieldUpdateOperationsInput | boolean | null
+    coastal_area_type?: NullableStringFieldUpdateOperationsInput | string | null
+    area_from_map?: NullableBoolFieldUpdateOperationsInput | boolean | null
     region_id?: NullableIntFieldUpdateOperationsInput | number | null
     country_id?: NullableIntFieldUpdateOperationsInput | number | null
     general_locations_id?: NullableIntFieldUpdateOperationsInput | number | null
@@ -13398,6 +13936,9 @@ export namespace Prisma {
   export type wardsUncheckedUpdateManyWithoutDistrictsInput = {
     ward_name?: NullableStringFieldUpdateOperationsInput | string | null
     ward_code?: IntFieldUpdateOperationsInput | number
+    is_coastal_area?: NullableBoolFieldUpdateOperationsInput | boolean | null
+    coastal_area_type?: NullableStringFieldUpdateOperationsInput | string | null
+    area_from_map?: NullableBoolFieldUpdateOperationsInput | boolean | null
     region_id?: NullableIntFieldUpdateOperationsInput | number | null
     country_id?: NullableIntFieldUpdateOperationsInput | number | null
     general_locations_id?: NullableIntFieldUpdateOperationsInput | number | null
@@ -13406,6 +13947,9 @@ export namespace Prisma {
   export type districtsCreateManyGeneralInput = {
     district_name?: string | null
     district_code: number
+    is_coastal_area?: boolean | null
+    coastal_area_type?: string | null
+    area_from_map?: boolean | null
     region_id?: number | null
     country_id?: number | null
   }
@@ -13413,6 +13957,9 @@ export namespace Prisma {
   export type placesCreateManyGeneralInput = {
     id?: number
     place_name?: string | null
+    is_coastal_area?: boolean | null
+    coastal_area_type?: string | null
+    area_from_map?: boolean | null
     ward_id?: number | null
     district_id?: number | null
     region_id?: number | null
@@ -13422,12 +13969,18 @@ export namespace Prisma {
   export type regionsCreateManyGeneralInput = {
     region_name?: string | null
     region_code: number
+    is_coastal_area?: boolean | null
+    area_from_map?: boolean | null
+    coastal_area_type?: string | null
     country_id?: number | null
   }
 
   export type wardsCreateManyGeneralInput = {
     ward_name?: string | null
     ward_code: number
+    is_coastal_area?: boolean | null
+    coastal_area_type?: string | null
+    area_from_map?: boolean | null
     district_id?: number | null
     region_id?: number | null
     country_id?: number | null
@@ -13436,6 +13989,9 @@ export namespace Prisma {
   export type districtsUpdateWithoutGeneralInput = {
     district_name?: NullableStringFieldUpdateOperationsInput | string | null
     district_code?: IntFieldUpdateOperationsInput | number
+    is_coastal_area?: NullableBoolFieldUpdateOperationsInput | boolean | null
+    coastal_area_type?: NullableStringFieldUpdateOperationsInput | string | null
+    area_from_map?: NullableBoolFieldUpdateOperationsInput | boolean | null
     countries?: countriesUpdateOneWithoutDistrictsNestedInput
     regions?: regionsUpdateOneWithoutDistrictsNestedInput
     wards?: wardsUpdateManyWithoutDistrictsNestedInput
@@ -13444,6 +14000,9 @@ export namespace Prisma {
   export type districtsUncheckedUpdateWithoutGeneralInput = {
     district_name?: NullableStringFieldUpdateOperationsInput | string | null
     district_code?: IntFieldUpdateOperationsInput | number
+    is_coastal_area?: NullableBoolFieldUpdateOperationsInput | boolean | null
+    coastal_area_type?: NullableStringFieldUpdateOperationsInput | string | null
+    area_from_map?: NullableBoolFieldUpdateOperationsInput | boolean | null
     region_id?: NullableIntFieldUpdateOperationsInput | number | null
     country_id?: NullableIntFieldUpdateOperationsInput | number | null
     wards?: wardsUncheckedUpdateManyWithoutDistrictsNestedInput
@@ -13452,12 +14011,18 @@ export namespace Prisma {
   export type districtsUncheckedUpdateManyWithoutGeneralInput = {
     district_name?: NullableStringFieldUpdateOperationsInput | string | null
     district_code?: IntFieldUpdateOperationsInput | number
+    is_coastal_area?: NullableBoolFieldUpdateOperationsInput | boolean | null
+    coastal_area_type?: NullableStringFieldUpdateOperationsInput | string | null
+    area_from_map?: NullableBoolFieldUpdateOperationsInput | boolean | null
     region_id?: NullableIntFieldUpdateOperationsInput | number | null
     country_id?: NullableIntFieldUpdateOperationsInput | number | null
   }
 
   export type placesUpdateWithoutGeneralInput = {
     place_name?: NullableStringFieldUpdateOperationsInput | string | null
+    is_coastal_area?: NullableBoolFieldUpdateOperationsInput | boolean | null
+    coastal_area_type?: NullableStringFieldUpdateOperationsInput | string | null
+    area_from_map?: NullableBoolFieldUpdateOperationsInput | boolean | null
     ward_id?: NullableIntFieldUpdateOperationsInput | number | null
     district_id?: NullableIntFieldUpdateOperationsInput | number | null
     region_id?: NullableIntFieldUpdateOperationsInput | number | null
@@ -13467,6 +14032,9 @@ export namespace Prisma {
   export type placesUncheckedUpdateWithoutGeneralInput = {
     id?: IntFieldUpdateOperationsInput | number
     place_name?: NullableStringFieldUpdateOperationsInput | string | null
+    is_coastal_area?: NullableBoolFieldUpdateOperationsInput | boolean | null
+    coastal_area_type?: NullableStringFieldUpdateOperationsInput | string | null
+    area_from_map?: NullableBoolFieldUpdateOperationsInput | boolean | null
     ward_id?: NullableIntFieldUpdateOperationsInput | number | null
     district_id?: NullableIntFieldUpdateOperationsInput | number | null
     region_id?: NullableIntFieldUpdateOperationsInput | number | null
@@ -13476,6 +14044,9 @@ export namespace Prisma {
   export type placesUncheckedUpdateManyWithoutGeneralInput = {
     id?: IntFieldUpdateOperationsInput | number
     place_name?: NullableStringFieldUpdateOperationsInput | string | null
+    is_coastal_area?: NullableBoolFieldUpdateOperationsInput | boolean | null
+    coastal_area_type?: NullableStringFieldUpdateOperationsInput | string | null
+    area_from_map?: NullableBoolFieldUpdateOperationsInput | boolean | null
     ward_id?: NullableIntFieldUpdateOperationsInput | number | null
     district_id?: NullableIntFieldUpdateOperationsInput | number | null
     region_id?: NullableIntFieldUpdateOperationsInput | number | null
@@ -13485,6 +14056,9 @@ export namespace Prisma {
   export type regionsUpdateWithoutGeneralInput = {
     region_name?: NullableStringFieldUpdateOperationsInput | string | null
     region_code?: IntFieldUpdateOperationsInput | number
+    is_coastal_area?: NullableBoolFieldUpdateOperationsInput | boolean | null
+    area_from_map?: NullableBoolFieldUpdateOperationsInput | boolean | null
+    coastal_area_type?: NullableStringFieldUpdateOperationsInput | string | null
     districts?: districtsUpdateManyWithoutRegionsNestedInput
     countries?: countriesUpdateOneWithoutRegionsNestedInput
     wards?: wardsUpdateManyWithoutRegionsNestedInput
@@ -13493,6 +14067,9 @@ export namespace Prisma {
   export type regionsUncheckedUpdateWithoutGeneralInput = {
     region_name?: NullableStringFieldUpdateOperationsInput | string | null
     region_code?: IntFieldUpdateOperationsInput | number
+    is_coastal_area?: NullableBoolFieldUpdateOperationsInput | boolean | null
+    area_from_map?: NullableBoolFieldUpdateOperationsInput | boolean | null
+    coastal_area_type?: NullableStringFieldUpdateOperationsInput | string | null
     country_id?: NullableIntFieldUpdateOperationsInput | number | null
     districts?: districtsUncheckedUpdateManyWithoutRegionsNestedInput
     wards?: wardsUncheckedUpdateManyWithoutRegionsNestedInput
@@ -13501,12 +14078,18 @@ export namespace Prisma {
   export type regionsUncheckedUpdateManyWithoutGeneralInput = {
     region_name?: NullableStringFieldUpdateOperationsInput | string | null
     region_code?: IntFieldUpdateOperationsInput | number
+    is_coastal_area?: NullableBoolFieldUpdateOperationsInput | boolean | null
+    area_from_map?: NullableBoolFieldUpdateOperationsInput | boolean | null
+    coastal_area_type?: NullableStringFieldUpdateOperationsInput | string | null
     country_id?: NullableIntFieldUpdateOperationsInput | number | null
   }
 
   export type wardsUpdateWithoutGeneralInput = {
     ward_name?: NullableStringFieldUpdateOperationsInput | string | null
     ward_code?: IntFieldUpdateOperationsInput | number
+    is_coastal_area?: NullableBoolFieldUpdateOperationsInput | boolean | null
+    coastal_area_type?: NullableStringFieldUpdateOperationsInput | string | null
+    area_from_map?: NullableBoolFieldUpdateOperationsInput | boolean | null
     countries?: countriesUpdateOneWithoutWardsNestedInput
     districts?: districtsUpdateOneWithoutWardsNestedInput
     regions?: regionsUpdateOneWithoutWardsNestedInput
@@ -13515,6 +14098,9 @@ export namespace Prisma {
   export type wardsUncheckedUpdateWithoutGeneralInput = {
     ward_name?: NullableStringFieldUpdateOperationsInput | string | null
     ward_code?: IntFieldUpdateOperationsInput | number
+    is_coastal_area?: NullableBoolFieldUpdateOperationsInput | boolean | null
+    coastal_area_type?: NullableStringFieldUpdateOperationsInput | string | null
+    area_from_map?: NullableBoolFieldUpdateOperationsInput | boolean | null
     district_id?: NullableIntFieldUpdateOperationsInput | number | null
     region_id?: NullableIntFieldUpdateOperationsInput | number | null
     country_id?: NullableIntFieldUpdateOperationsInput | number | null
@@ -13523,6 +14109,9 @@ export namespace Prisma {
   export type wardsUncheckedUpdateManyWithoutGeneralInput = {
     ward_name?: NullableStringFieldUpdateOperationsInput | string | null
     ward_code?: IntFieldUpdateOperationsInput | number
+    is_coastal_area?: NullableBoolFieldUpdateOperationsInput | boolean | null
+    coastal_area_type?: NullableStringFieldUpdateOperationsInput | string | null
+    area_from_map?: NullableBoolFieldUpdateOperationsInput | boolean | null
     district_id?: NullableIntFieldUpdateOperationsInput | number | null
     region_id?: NullableIntFieldUpdateOperationsInput | number | null
     country_id?: NullableIntFieldUpdateOperationsInput | number | null
@@ -13531,6 +14120,9 @@ export namespace Prisma {
   export type districtsCreateManyRegionsInput = {
     district_name?: string | null
     district_code: number
+    is_coastal_area?: boolean | null
+    coastal_area_type?: string | null
+    area_from_map?: boolean | null
     general_locations_id?: number | null
     country_id?: number | null
   }
@@ -13538,6 +14130,9 @@ export namespace Prisma {
   export type wardsCreateManyRegionsInput = {
     ward_name?: string | null
     ward_code: number
+    is_coastal_area?: boolean | null
+    coastal_area_type?: string | null
+    area_from_map?: boolean | null
     district_id?: number | null
     country_id?: number | null
     general_locations_id?: number | null
@@ -13546,6 +14141,9 @@ export namespace Prisma {
   export type districtsUpdateWithoutRegionsInput = {
     district_name?: NullableStringFieldUpdateOperationsInput | string | null
     district_code?: IntFieldUpdateOperationsInput | number
+    is_coastal_area?: NullableBoolFieldUpdateOperationsInput | boolean | null
+    coastal_area_type?: NullableStringFieldUpdateOperationsInput | string | null
+    area_from_map?: NullableBoolFieldUpdateOperationsInput | boolean | null
     countries?: countriesUpdateOneWithoutDistrictsNestedInput
     general?: generalUpdateOneWithoutDistrictsNestedInput
     wards?: wardsUpdateManyWithoutDistrictsNestedInput
@@ -13554,6 +14152,9 @@ export namespace Prisma {
   export type districtsUncheckedUpdateWithoutRegionsInput = {
     district_name?: NullableStringFieldUpdateOperationsInput | string | null
     district_code?: IntFieldUpdateOperationsInput | number
+    is_coastal_area?: NullableBoolFieldUpdateOperationsInput | boolean | null
+    coastal_area_type?: NullableStringFieldUpdateOperationsInput | string | null
+    area_from_map?: NullableBoolFieldUpdateOperationsInput | boolean | null
     general_locations_id?: NullableIntFieldUpdateOperationsInput | number | null
     country_id?: NullableIntFieldUpdateOperationsInput | number | null
     wards?: wardsUncheckedUpdateManyWithoutDistrictsNestedInput
@@ -13562,6 +14163,9 @@ export namespace Prisma {
   export type districtsUncheckedUpdateManyWithoutRegionsInput = {
     district_name?: NullableStringFieldUpdateOperationsInput | string | null
     district_code?: IntFieldUpdateOperationsInput | number
+    is_coastal_area?: NullableBoolFieldUpdateOperationsInput | boolean | null
+    coastal_area_type?: NullableStringFieldUpdateOperationsInput | string | null
+    area_from_map?: NullableBoolFieldUpdateOperationsInput | boolean | null
     general_locations_id?: NullableIntFieldUpdateOperationsInput | number | null
     country_id?: NullableIntFieldUpdateOperationsInput | number | null
   }
@@ -13569,6 +14173,9 @@ export namespace Prisma {
   export type wardsUpdateWithoutRegionsInput = {
     ward_name?: NullableStringFieldUpdateOperationsInput | string | null
     ward_code?: IntFieldUpdateOperationsInput | number
+    is_coastal_area?: NullableBoolFieldUpdateOperationsInput | boolean | null
+    coastal_area_type?: NullableStringFieldUpdateOperationsInput | string | null
+    area_from_map?: NullableBoolFieldUpdateOperationsInput | boolean | null
     countries?: countriesUpdateOneWithoutWardsNestedInput
     districts?: districtsUpdateOneWithoutWardsNestedInput
     general?: generalUpdateOneWithoutWardsNestedInput
@@ -13577,6 +14184,9 @@ export namespace Prisma {
   export type wardsUncheckedUpdateWithoutRegionsInput = {
     ward_name?: NullableStringFieldUpdateOperationsInput | string | null
     ward_code?: IntFieldUpdateOperationsInput | number
+    is_coastal_area?: NullableBoolFieldUpdateOperationsInput | boolean | null
+    coastal_area_type?: NullableStringFieldUpdateOperationsInput | string | null
+    area_from_map?: NullableBoolFieldUpdateOperationsInput | boolean | null
     district_id?: NullableIntFieldUpdateOperationsInput | number | null
     country_id?: NullableIntFieldUpdateOperationsInput | number | null
     general_locations_id?: NullableIntFieldUpdateOperationsInput | number | null
@@ -13585,6 +14195,9 @@ export namespace Prisma {
   export type wardsUncheckedUpdateManyWithoutRegionsInput = {
     ward_name?: NullableStringFieldUpdateOperationsInput | string | null
     ward_code?: IntFieldUpdateOperationsInput | number
+    is_coastal_area?: NullableBoolFieldUpdateOperationsInput | boolean | null
+    coastal_area_type?: NullableStringFieldUpdateOperationsInput | string | null
+    area_from_map?: NullableBoolFieldUpdateOperationsInput | boolean | null
     district_id?: NullableIntFieldUpdateOperationsInput | number | null
     country_id?: NullableIntFieldUpdateOperationsInput | number | null
     general_locations_id?: NullableIntFieldUpdateOperationsInput | number | null

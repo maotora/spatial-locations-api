@@ -25,6 +25,9 @@ model countries {
 model districts {
   district_name        String?
   district_code        Int                      @id
+  is_coastal_area      Boolean?                 @default(false)
+  coastal_area_type    String?                  @db.VarChar
+  area_from_map        Boolean?                 @default(false)
   general_locations_id Int?
   region_id            Int?
   country_id           Int?
@@ -61,6 +64,9 @@ model general {
 model places {
   id                   Int                      @id @default(autoincrement())
   place_name           String?
+  is_coastal_area      Boolean?                 @default(false)
+  coastal_area_type    String?                  @db.VarChar
+  area_from_map        Boolean?                 @default(false)
   ward_id              Int?
   district_id          Int?
   region_id            Int?
@@ -79,6 +85,9 @@ model places {
 model regions {
   region_name          String?
   region_code          Int                      @id
+  is_coastal_area      Boolean?                 @default(false)
+  area_from_map        Boolean?                 @default(false)
+  coastal_area_type    String?                  @db.VarChar
   general_locations_id Int?
   country_id           Int?
   geom                 Unsupported("geometry")?
@@ -103,6 +112,9 @@ model spatial_ref_sys {
 model wards {
   ward_name            String?
   ward_code            Int                      @id
+  is_coastal_area      Boolean?                 @default(false)
+  coastal_area_type    String?                  @db.VarChar
+  area_from_map        Boolean?                 @default(false)
   district_id          Int?
   region_id            Int?
   country_id           Int?
